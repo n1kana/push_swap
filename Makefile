@@ -4,8 +4,9 @@ SRC = test.c
 INCLUDES = includes
 
 PRE = ./srcs/
-PRINTF_DIR = ./ft_printf
-LIBFT_DIR = ./libft
+LIB_DIR = ./lib
+PRINTF_DIR = $(LIB_DIR)/ft_printf
+LIBFT_DIR = $(LIB_DIR)/libft
 LIBFT = $(LIBFT_DIR)/libft.a
 PRINTF = $(PRINTF_DIR)/libftprintf.a
 
