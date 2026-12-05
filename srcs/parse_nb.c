@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   parse.c                                            :+:      :+:    :+:   */
+/*   parse_nb.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 19:05:45 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/05 19:11:53 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/05 19:17:40 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -48,4 +48,4 @@ static int	have_space(char	*str)
 
 
 // Fonction Principal de check pour savoir si les argument sont bons
-int	is_valid(char *arg);
+int	is_valid_nb(char *arg);

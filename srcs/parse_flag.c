@@ -6,8 +6,9 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 19:16:43 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/05 19:16:44 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/05 19:17:51 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
+int	is_valid_flag(char *arg);
 
