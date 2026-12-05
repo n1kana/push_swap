@@ -4,9 +4,11 @@ SRC = parse_nb.c parse_flag.c
 INCLUDES = includes
 
 PRE = ./srcs/
+
 LIB_DIR = ./lib
 PRINTF_DIR = $(LIB_DIR)/ft_printf
 LIBFT_DIR = $(LIB_DIR)/libft
+
 LIBFT = $(LIBFT_DIR)/libft.a
 PRINTF = $(PRINTF_DIR)/libftprintf.a
 

@@ -6,7 +6,7 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 19:12:18 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/05 19:25:13 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/05 19:31:12 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,6 +21,7 @@ typedef struct s_node
 }	t_node;
 
 // Parsing
-int	is_valid(char *arg);
+int	is_valid_nb(char *arg);
+int	is_valid_flag(char *arg);
 
 #endif
