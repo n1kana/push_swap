@@ -6,7 +6,7 @@
 /*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 14:21:53 by thalbart          #+#    #+#             */
-/*   Updated: 2026/12/05 19:16:20 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/05 19:18:30 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@ int	main(int ac, char **av)
 {
 	char	*nbarg;
 	char	*flagarg;
-	int	i;
+	int		i;
 
 	i = 0;
 	if (ac == 1)
