@@ -28,7 +28,7 @@ $(LIBFT):
 $(PRINTF):
 	@$(MAKE) -C $(PRINTF_DIR)
 
-%.o: %.c Makefile
+%.o: %.c Makefile $(INCLUDES)/push_swap.h
 	@$(CC) -c $(CFLAGS) $< -o $@
 
 clean:
