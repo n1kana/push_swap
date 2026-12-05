@@ -3,97 +3,84 @@
 /*                                                        :::      ::::::::   */
 /*   ft_split.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/14 15:59:33 by thalbart          #+#    #+#             */
-/*   Updated: 2026/11/19 15:52:05 by thalbart         ###   ########lyon.fr   */
+/*   Created: 2026/11/13 12:20:08 by lemille           #+#    #+#             */
+/*   Updated: 2026/11/17 14:10:34 by lemille          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
+#include <stdlib.h>
 
-static size_t	count_word(char const *s, char c)
+static int	ft_cleanfree(char **dest, size_t l)
 {
-	size_t	i;
-	size_t	count;
+	size_t	k;
 
-	if (s == NULL)
-		return (0);
-	count = 0;
-	i = 0;
-	if (s[0] != c)
-		count++;
-	while (s[i])
+	k = 0;
+	while (k < l)
+		free(dest[k++]);
+	free(dest);
+	return (0);
+}
+
+static int	ft_putword(char **dest, char const *s, char c)
+{
+	size_t	len;
+	size_t	k;
+	size_t	l;
+	size_t	d;
+
+	k = 0;
+	l = 0;
+	while (s[k] == c && s[k])
+		k++;
+	while (s[k])
 	{
-		if (s[i] != c && (s[i - 1] == c || i == 0))
+		d = k;
+		while (s[k] != c && s[k])
+			k++;
+		len = k - d;
+		dest[l] = malloc(len + 1);
+		if (!dest[l])
+			return (ft_cleanfree(dest, l));
+		ft_strlcpy(dest[l++], &s[d], (len + 1));
+		while (s[k] == c && s[k])
+			k++;
+	}
+	dest[l] = NULL;
+	return (1);
+}
+
+static size_t	ft_countword(char const *s, char c)
+{
+	size_t	count;
+	size_t	k;
+
+	k = 0;
+	count = 0;
+	while (s[k])
+	{
+		while (s[k] == c && s[k])
+			k++;
+		if (s[k])
 			count++;
-		i++;
+		while (s[k] != c && s[k])
+			k++;
 	}
 	return (count);
 }
 
-static size_t	len_word(const char *s, char c)
-{
-	size_t	i;
-
-	i = 0;
-	while (s[i] && s[i] != c)
-		i++;
-	return (i);
-}
-
-static void	free_tab(char **strs)
-{
-	size_t	i;
-
-	i = 0;
-	while (strs[i])
-	{
-		free(strs[i]);
-		i++;
-	}
-	free(strs);
-}
-
-static char	**fill_split(char **strs, char c, char const *s, size_t j)
-{
-	size_t	i;
-	size_t	k;
-
-	i = 0;
-	k = 0;
-	while (s[i])
-	{
-		while (s[i] == c && s[i])
-			i++;
-		if (s[i] == '\0')
-			break ;
-		strs[k] = malloc(sizeof(char) * len_word(&s[i], c) + 1);
-		if (!strs[k])
-		{
-			free_tab(strs);
-			return (NULL);
-		}
-		j = 0;
-		while (s[i] != c && s[i])
-			strs[k][j++] = s[i++];
-		strs[k++][j] = '\0';
-	}
-	strs[k] = NULL;
-	return (strs);
-}
-
 char	**ft_split(char const *s, char c)
 {
-	size_t	j;
-	char	**strs;
+	char	**dest;
 
-	j = 0;
 	if (s == NULL)
 		return (NULL);
-	strs = malloc(sizeof(char *) * (count_word(s, c) + 1));
-	if (!strs)
+	dest = malloc(sizeof(char *) * (ft_countword(s, c) + 1));
+	if (!dest)
 		return (NULL);
-	if (!fill_split(strs, c, s, j))
+	if (!ft_putword(dest, s, c))
 		return (NULL);
-	return (strs);
+	return (dest);
 }

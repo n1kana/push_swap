@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_isdigit.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/05 15:57:58 by thalbart          #+#    #+#             */
-/*   Updated: 2026/11/19 14:51:16 by thalbart         ###   ########lyon.fr   */
+/*   Created: 2026/11/17 21:22:25 by lemille           #+#    #+#             */
+/*   Updated: 2026/11/18 18:15:05 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 

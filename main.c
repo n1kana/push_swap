@@ -6,7 +6,7 @@
 /*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 14:21:53 by thalbart          #+#    #+#             */
-/*   Updated: 2026/12/05 14:37:38 by thalbart         ###   ########lyon.fr   */
+/*   Updated: 2026/12/05 17:36:24 by lewn             ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -48,6 +48,6 @@ int	main(int ac, char **av)
 		if (!is_valid(av[i]))
 			return (0);
 		if (have_space(av[i]))
-			ft_split.c(av[i])
+			return (0);
 	}
 }

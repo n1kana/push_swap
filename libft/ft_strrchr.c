@@ -3,32 +3,29 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strrchr.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/09 11:45:02 by thalbart          #+#    #+#             */
-/*   Updated: 2026/11/18 15:51:33 by thalbart         ###   ########lyon.fr   */
+/*   Created: 2026/11/11 18:00:34 by lemille           #+#    #+#             */
+/*   Updated: 2026/11/11 18:41:41 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
 char	*ft_strrchr(const char *s, int c)
 {
-	const char		*str;
-	int				i;
-	char			a;
+	char	*temp;
+	char	*str;
 
-	a = c;
-	i = 0;
-	while (s[i])
-		i++;
-	while (i >= 0)
+	temp = NULL;
+	str = (char *)s;
+	while (*str)
 	{
-		if (s[i] == a)
-		{
-			str = &s[i];
-			return ((char *)str);
-		}
-		i--;
+		if ((char)c == *str)
+			temp = (char *)str;
+		str++;
 	}
-	return (NULL);
+	if ((char)c == '\0')
+		return (str);
+	return (temp);
 }

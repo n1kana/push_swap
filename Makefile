@@ -1,0 +1,45 @@
+NAME = push_swap
+
+SRC = test.c
+INCLUDES = includes
+
+PRE = ./srcs/
+PRINTF_DIR = ./ft_printf
+LIBFT_DIR = ./libft
+LIBFT = $(LIBFT_DIR)/libft.a
+PRINTF = $(PRINTF_DIR)/libftprintf.a
+
+MAIN = main.c
+SRCS = $(MAIN) ${addprefix ${PRE}, ${SRC}}
+OBJS = ${SRCS:.c=.o}
+
+CC = cc
+CFLAGS = -Wall -Wextra -Werror -I$(INCLUDES) -I$(LIBFT_DIR) -I$(PRINTF_DIR)
+
+all: $(NAME)
+
+$(NAME): $(OBJS) $(PRINTF) $(LIBFT)
+	@$(CC) $(OBJS) $(PRINTF) $(LIBFT) -o $(NAME)
+
+$(LIBFT):
+	@$(MAKE) -C $(LIBFT_DIR)
+
+$(PRINTF):
+	@$(MAKE) -C $(PRINTF_DIR)
+
+%.o: %.c Makefile
+	@$(CC) -c $(CFLAGS) $< -o $@
+
+clean:
+	@rm -f $(OBJS)
+	@$(MAKE) -C $(LIBFT_DIR) clean
+	@$(MAKE) -C $(PRINTF_DIR) clean
+
+fclean: clean
+	@rm -f $(NAME)
+	@$(MAKE) -C $(LIBFT_DIR) fclean
+	@$(MAKE) -C $(PRINTF_DIR) fclean
+
+re: fclean all
+
+.PHONY: all clean fclean re

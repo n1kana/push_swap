@@ -3,37 +3,36 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strmapi.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/15 23:06:26 by thalbart          #+#    #+#             */
-/*   Updated: 2026/11/18 16:44:48 by thalbart         ###   ########lyon.fr   */
+/*   Created: 2026/11/16 12:07:31 by lemille           #+#    #+#             */
+/*   Updated: 2026/11/16 12:26:51 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
+#include <stdlib.h>
 
 char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 {
-	size_t		i;
-	size_t		len;
-	char		*str;
+	char	*dest;
+	size_t	len;
+	size_t	k;
 
-	if (s[0] == '\0')
+	k = 0;
+	len = ft_strlen(s);
+	if (!ft_strlen(s))
 	{
-		str = malloc(sizeof(char) * 1);
-		if (!str)
-			return (NULL);
-		str[0] = '\0';
-		return (str);
+		dest = malloc(1);
+		dest[k] = '\0';
+		return (dest);
 	}
-	len = 0;
-	while (s[len])
-		len++;
-	str = malloc(sizeof(char) * len + 1);
-	if (!str)
-		return (NULL);
-	i = -1;
-	while (s[++i])
-		str[i] = f(i, s[i]);
-	str[i] = '\0';
-	return (str);
+	dest = malloc(len + 1);
+	while (k < len)
+	{
+		dest[k] = f(k, s[k]);
+		k++;
+	}
+	dest[k] = '\0';
+	return (dest);
 }

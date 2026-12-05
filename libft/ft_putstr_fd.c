@@ -3,22 +3,17 @@
 /*                                                        :::      ::::::::   */
 /*   ft_putstr_fd.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/16 15:37:57 by thalbart          #+#    #+#             */
-/*   Updated: 2026/11/18 16:46:35 by thalbart         ###   ########lyon.fr   */
+/*   Created: 2026/11/16 15:59:48 by lemille           #+#    #+#             */
+/*   Updated: 2026/11/16 16:01:36 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
 void	ft_putstr_fd(char *s, int fd)
 {
-	int	i;
-
-	i = 0;
-	while (s[i])
-	{
-		ft_putchar_fd(s[i], fd);
-		i++;
-	}
+	while (*s)
+		ft_putchar_fd(*s++, fd);
 }

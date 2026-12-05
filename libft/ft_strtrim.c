@@ -3,53 +3,57 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strtrim.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/14 14:28:37 by thalbart          #+#    #+#             */
-/*   Updated: 2026/11/20 13:14:55 by thalbart         ###   ########lyon.fr   */
+/*   Created: 2026/11/12 17:58:21 by lemille           #+#    #+#             */
+/*   Updated: 2026/11/13 12:16:38 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
+#include <stdlib.h>
 
-static int	is_set(char const *set, char c)
+static	size_t	ft_checkend(char const *s1, char const *set, size_t start)
 {
-	int	i;
+	size_t	end;
 
-	i = 0;
-	while (set[i])
-	{
-		if (set[i] == c)
-			return (1);
-		i++;
-	}
-	return (0);
+	end = ft_strlen(s1);
+	while (end > start && ft_strrchr(set, s1[end - 1]))
+		end--;
+	return (end);
+}
+
+static	size_t	ft_checkstart(char const *s1, char const *set)
+{
+	size_t	start;
+
+	start = 0;
+	while (s1[start] && ft_strchr(set, s1[start]))
+		start++;
+	return (start);
 }
 
 char	*ft_strtrim(char const *s1, char const *set)
 {
-	int			i;
-	int			len;
-	int			last;
-	char		*str;
+	char	*dest;
+	size_t	start;
+	size_t	len;
+	size_t	end;
 
-	i = 0;
-	len = 0;
-	while (s1[i] && is_set(set, s1[i]))
-		i++;
-	len = ft_strlen(s1);
-	last = len - 1;
-	while (last >= i && is_set(set, s1[last]))
-		last--;
-	len = last - i + 1;
-	str = malloc(sizeof(char *) * len + 1);
-	if (!str)
-		return (NULL);
-	last = 0;
-	while (last < len)
+	if (!ft_strlen(s1))
 	{
-		str[last] = s1[i + last];
-		last++;
+		dest = malloc(1);
+		if (!dest)
+			return (NULL);
+		*dest = '\0';
+		return (dest);
 	}
-	str[last] = '\0';
-	return (str);
+	start = ft_checkstart(s1, set);
+	end = ft_checkend(s1, set, start);
+	len = end - start;
+	dest = malloc((len + 1));
+	if (!dest)
+		return (NULL);
+	ft_strlcpy(dest, &s1[start], (len + 1));
+	return (dest);
 }

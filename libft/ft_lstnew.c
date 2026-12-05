@@ -3,23 +3,24 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstnew.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/17 12:16:53 by thalbart          #+#    #+#             */
-/*   Updated: 2026/11/17 12:33:19 by thalbart         ###   ########lyon.fr   */
+/*   Created: 2026/11/16 20:03:37 by lemille           #+#    #+#             */
+/*   Updated: 2026/11/17 08:52:59 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
+#include <stdlib.h>
 
 t_list	*ft_lstnew(void *content)
 {
-	t_list	*lst;
+	t_list	*ptr;
 
-	lst = malloc(sizeof(t_list));
-	if (!lst)
+	ptr = malloc(sizeof(t_list));
+	if (!ptr)
 		return (NULL);
-	lst->content = content;
-	lst->next = NULL;
-	return (lst);
+	ptr->content = content;
+	ptr->next = NULL;
+	return (ptr);
 }

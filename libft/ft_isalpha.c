@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_isalpha.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/05 15:50:34 by thalbart          #+#    #+#             */
-/*   Updated: 2026/11/19 15:23:09 by thalbart         ###   ########lyon.fr   */
+/*   Created: 2026/11/09 12:10:44 by lemille           #+#    #+#             */
+/*   Updated: 2026/11/11 18:41:27 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 

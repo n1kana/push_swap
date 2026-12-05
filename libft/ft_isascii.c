@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_isascii.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/05 16:03:32 by thalbart          #+#    #+#             */
-/*   Updated: 2026/11/19 15:17:53 by thalbart         ###   ########lyon.fr   */
+/*   Created: 2026/11/09 14:10:45 by lemille           #+#    #+#             */
+/*   Updated: 2026/11/09 14:12:06 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 

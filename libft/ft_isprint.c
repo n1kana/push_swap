@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_isprint.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/05 16:28:30 by thalbart          #+#    #+#             */
-/*   Updated: 2026/11/19 14:52:21 by thalbart         ###   ########lyon.fr   */
+/*   Created: 2026/11/09 14:13:11 by lemille           #+#    #+#             */
+/*   Updated: 2026/11/11 14:39:11 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 

@@ -3,38 +3,35 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strnstr.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/09 13:25:26 by thalbart          #+#    #+#             */
-/*   Updated: 2026/11/19 15:44:42 by thalbart         ###   ########lyon.fr   */
+/*   Created: 2026/11/12 10:25:38 by lemille           #+#    #+#             */
+/*   Updated: 2026/11/12 10:52:19 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
-char	*ft_strnstr(const char *larg, const char *small, size_t len)
+char	*ft_strnstr(const char *big, const char *little, size_t len)
 {
-	size_t		i;
-	size_t		j;
+	size_t	k;
+	size_t	i;
 
+	k = 0;
 	i = 0;
-	j = 0;
-	if (!larg)
-		return (NULL);
-	if (small[0] == '\0')
-		return ((char *) larg);
-	while (i < len && larg[i])
+	if (ft_strlen(little) == 0)
+		return ((char *)big);
+	while (k < len && big[k])
 	{
-		if (larg[i] == small[j])
+		if (little[0] == big[k])
 		{
-			while (i + j < len && larg[i + j] == small[j] && larg[i + j])
-			{
-				if (small[j + 1] == '\0')
-					return ((char *)&larg[i]);
-				j++;
-			}
-			j = 0;
+			while (little[i] && little[i] == big[k + i] && len > k + i)
+				i++;
+			if (!(little[i]))
+				return ((char *)&big[k]);
+			i = 0;
 		}
-		i++;
+		k++;
 	}
 	return (NULL);
 }

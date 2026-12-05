@@ -1,26 +1,30 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_printf.c                                        :+:      :+:    :+:   */
+/*   ft_print_str.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/24 11:06:31 by thalbart          #+#    #+#             */
-/*   Updated: 2026/11/30 11:58:19 by thalbart         ###   ########lyon.fr   */
+/*   Created: 2026/11/20 18:52:59 by lemille           #+#    #+#             */
+/*   Updated: 2026/11/25 13:54:20 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "ft_printf.h"
+#include "libft.h"
 
-int	ft_printf(const char *str, ...)
+int	ft_print_c(char c)
 {
-	va_list	ap;
-	int		ret;
+	ft_putchar_fd(c, 1);
+	return (1);
+}
 
+int	ft_print_s(char *str)
+{
 	if (!str)
-		return (-1);
-	va_start(ap, str);
-	ret = read_str(str, &ap);
-	va_end(ap);
-	return (ret);
+	{
+		ft_putstr_fd("(null)", 1);
+		return (ft_strlen("(null)"));
+	}
+	ft_putstr_fd(str, 1);
+	return (ft_strlen(str));
 }

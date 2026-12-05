@@ -3,33 +3,30 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strlcat.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/07 16:47:55 by thalbart          #+#    #+#             */
-/*   Updated: 2026/11/19 15:48:10 by thalbart         ###   ########lyon.fr   */
+/*   Created: 2026/11/11 14:39:42 by lemille           #+#    #+#             */
+/*   Updated: 2026/11/11 14:39:45 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
-size_t	ft_strlcat(char *dest, const char *src, size_t size)
+size_t	ft_strlcat(char *dst, const char *src, size_t size)
 {
-	size_t	i;
-	size_t	j;
-	size_t	res;
+	size_t	dst_len;
+	size_t	k;
+	size_t	l;
 
-	i = 0;
-	while (i < size && dest[i])
-		i++;
-	res = ft_strlen(src) + i;
-	if (size == i)
+	k = 0;
+	l = 0;
+	dst_len = ft_strlen(dst);
+	if ((dst_len >= size))
 		return (size + ft_strlen(src));
-	j = 0;
-	while (src[j] && i + 1 < size)
-	{
-		dest[i] = src[j];
-		j++;
-		i++;
-	}
-	dest [i] = '\0';
-	return (res);
+	while (dst[k])
+		k++;
+	while (k < (size - 1) && src[l])
+		dst[k++] = src[l++];
+	dst[k] = '\0';
+	return (dst_len + ft_strlen(src));
 }

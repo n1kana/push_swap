@@ -3,13 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   ft_putchar_fd.c                                    :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/16 15:36:14 by thalbart          #+#    #+#             */
-/*   Updated: 2026/11/18 16:45:56 by thalbart         ###   ########lyon.fr   */
+/*   Created: 2026/11/16 15:57:50 by lemille           #+#    #+#             */
+/*   Updated: 2026/11/16 15:58:38 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
-#include "libft.h"
+
+#include "unistd.h"
 
 void	ft_putchar_fd(char c, int fd)
 {

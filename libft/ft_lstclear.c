@@ -3,28 +3,28 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstclear.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/18 11:35:47 by thalbart          #+#    #+#             */
-/*   Updated: 2026/11/18 16:52:03 by thalbart         ###   ########lyon.fr   */
+/*   Created: 2026/11/17 16:26:41 by lemille           #+#    #+#             */
+/*   Updated: 2026/11/17 19:27:21 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
 void	ft_lstclear(t_list **lst, void (*del)(void*))
 {
-	t_list	*tmp;
-	t_list	*next;
+	t_list	*temp;
+	t_list	*k;
 
-	if (!lst)
+	if (!lst || !*lst)
 		return ;
-	tmp = *lst;
-	while (tmp != NULL)
+	k = *lst;
+	while (k)
 	{
-		next = tmp->next;
-		del(tmp->content);
-		free(tmp);
-		tmp = next;
+		temp = k->next;
+		ft_lstdelone(k, del);
+		k = temp;
 	}
 	*lst = NULL;
 }

@@ -3,24 +3,27 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memcmp.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/11 12:22:58 by thalbart          #+#    #+#             */
-/*   Updated: 2026/11/18 15:55:32 by thalbart         ###   ########lyon.fr   */
+/*   Created: 2026/11/12 10:02:42 by lemille           #+#    #+#             */
+/*   Updated: 2026/11/12 12:30:29 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
 int	ft_memcmp(const void *s1, const void *s2, size_t n)
 {
-	size_t	i;
+	const unsigned char	*str1;
+	const unsigned char	*str2;
+	size_t				k;
 
-	i = 0;
+	k = 0;
+	str1 = (const unsigned char *)s1;
+	str2 = (const unsigned char *)s2;
 	if (n == 0)
 		return (0);
-	while (i < n && ((unsigned char *)s1)[i] == ((unsigned char *)s2)[i])
-		i++;
-	if (i < n)
-		return (((unsigned char *)s1)[i] - ((unsigned char *)s2)[i]);
-	return (0);
+	while (k < (n - 1) && (str1[k] == str2[k]))
+		k++;
+	return (str1[k] - str2[k]);
 }

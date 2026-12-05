@@ -3,21 +3,25 @@
 /*                                                        :::      ::::::::   */
 /*   ft_striteri.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/16 14:34:44 by thalbart          #+#    #+#             */
-/*   Updated: 2026/11/18 16:45:15 by thalbart         ###   ########lyon.fr   */
+/*   Created: 2026/11/16 14:42:29 by lemille           #+#    #+#             */
+/*   Updated: 2026/11/16 15:56:50 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "libft.h"
+
 void	ft_striteri(char *s, void (*f)(unsigned int, char*))
 {
-	int	i;
+	size_t	len;
+	size_t	k;
 
-	i = 0;
-	while (s[i])
+	k = 0;
+	len = ft_strlen(s);
+	while (k < len)
 	{
-		f(i, &s[i]);
-		i++;
+		f(k, &s[k]);
+		k++;
 	}
 }

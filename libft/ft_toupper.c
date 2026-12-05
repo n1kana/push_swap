@@ -3,16 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   ft_toupper.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/07 17:05:42 by thalbart          #+#    #+#             */
-/*   Updated: 2026/11/13 12:43:06 by thalbart         ###   ########lyon.fr   */
+/*   Created: 2026/11/11 14:38:56 by lemille           #+#    #+#             */
+/*   Updated: 2026/11/13 16:19:20 by lemille          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 int	ft_toupper(int c)
 {
-	if (c >= 97 && c <= 122)
-		c = c - 32;
+	if (c >= 'a' && c <= 'z')
+		c -= 'a' - 'A';
 	return (c);
 }

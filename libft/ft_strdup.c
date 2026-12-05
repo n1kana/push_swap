@@ -3,32 +3,25 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strdup.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/13 17:07:27 by thalbart          #+#    #+#             */
-/*   Updated: 2026/11/18 16:04:27 by thalbart         ###   ########lyon.fr   */
+/*   Created: 2026/11/12 13:06:00 by lemille           #+#    #+#             */
+/*   Updated: 2026/11/12 13:18:12 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
+#include <stdlib.h>
 
 char	*ft_strdup(const char *s)
 {
-	char		*str;
-	int			i;
-	int			len;
+	char	*dest;
+	size_t	size;
 
-	i = 0;
-	len = 0;
-	while (s[len])
-		len++;
-	str = malloc(sizeof(char) * len + 1);
-	if (!str)
+	size = ft_strlen(s);
+	dest = malloc(sizeof(char) * (size + 1));
+	if (!dest)
 		return (NULL);
-	while (i < len)
-	{
-		str[i] = s[i];
-		i++;
-	}
-	str[i] = '\0';
-	return (str);
+	ft_memcpy(dest, s, size + 1);
+	return (dest);
 }

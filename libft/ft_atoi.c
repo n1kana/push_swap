@@ -3,34 +3,36 @@
 /*                                                        :::      ::::::::   */
 /*   ft_atoi.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/09 12:05:20 by thalbart          #+#    #+#             */
-/*   Updated: 2026/11/19 15:22:00 by thalbart         ###   ########lyon.fr   */
+/*   Created: 2026/11/12 10:53:16 by lemille           #+#    #+#             */
+/*   Updated: 2026/11/12 11:56:24 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
-int	ft_atoi(const char *str)
-{
-	int	i;
-	int	res;
-	int	sign;
+#include "libft.h"
 
-	i = 0;
-	res = 0;
+int	ft_atoi(const char *nptr)
+{
+	long	result;
+	int		sign;
+	size_t	k;
+
+	k = 0;
 	sign = 1;
-	while (str[i] == 32 || ((str[i] >= 9) && (str[i] <= 13)))
-		i++;
-	if (str[i] == '-' || str[i] == '+')
+	result = 0;
+	while (nptr[k] == ' ' || (nptr[k] >= 9 && nptr[k] <= 13))
+		k++;
+	if (nptr[k] == '+' || nptr[k] == '-')
 	{
-		if (str[i] == '-')
+		if (nptr[k] == '-')
 			sign = -1;
-		i++;
+		k++;
 	}
-	while (str[i] >= '0' && str[i] <= '9')
+	while (ft_isdigit((nptr[k])))
 	{
-		res = res * 10 + (str[i] - '0');
-		i++;
+		result *= 10;
+		result += nptr[k++] - '0';
 	}
-	return (res * sign);
+	return (result * sign);
 }

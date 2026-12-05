@@ -3,27 +3,26 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstadd_back.c                                   :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/17 14:25:50 by thalbart          #+#    #+#             */
-/*   Updated: 2026/11/17 16:10:19 by thalbart         ###   ########lyon.fr   */
+/*   Created: 2026/11/17 15:33:25 by lemille           #+#    #+#             */
+/*   Updated: 2026/11/17 16:05:27 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
 void	ft_lstadd_back(t_list **lst, t_list *new)
 {
-	t_list	*tmp;
+	t_list	*temp;
 
-	if (!lst || !new)
-		return ;
+	temp = *lst;
 	if (!*lst)
-	{
 		*lst = new;
-		return ;
+	else
+	{
+		while (temp->next)
+			temp = temp->next;
+		temp->next = new;
 	}
-	tmp = *lst;
-	while (tmp->next != NULL)
-		tmp = tmp->next;
-	tmp->next = new;
 }

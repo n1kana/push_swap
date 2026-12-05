@@ -3,16 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   ft_tolower.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/07 17:10:18 by thalbart          #+#    #+#             */
-/*   Updated: 2026/11/13 13:23:34 by thalbart         ###   ########lyon.fr   */
+/*   Created: 2026/11/11 17:44:39 by lemille           #+#    #+#             */
+/*   Updated: 2026/11/11 17:46:54 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 int	ft_tolower(int c)
 {
 	if (c >= 'A' && c <= 'Z')
-		c = c + 32;
+		c += 'a' - 'A';
 	return (c);
 }

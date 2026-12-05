@@ -3,65 +3,76 @@
 /*                                                        :::      ::::::::   */
 /*   ft_itoa.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/15 22:14:38 by thalbart          #+#    #+#             */
-/*   Updated: 2026/11/18 16:38:28 by thalbart         ###   ########lyon.fr   */
+/*   Created: 2026/11/13 17:49:14 by lemille           #+#    #+#             */
+/*   Updated: 2026/11/17 15:34:04 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
+#include <stdlib.h>
 
-static int	len_tab(long int i)
+static char	*ft_strrev(char *str)
 {
-	int	len;
+	char	temp;
+	size_t	k;
+	size_t	l;
 
-	len = 0;
-	if (i > 0)
+	k = 0;
+	l = ft_strlen(str) - 1;
+	if (str[k] == '-')
+		k++;
+	while (k < l)
 	{
-		while (i >= 10)
-		{
-			len++;
-			i = i / 10;
-		}
+		temp = str[k];
+		str[k++] = str[l];
+		str[l--] = temp;
 	}
-	else if (i < 0)
+	return (str);
+}
+
+static size_t	ft_intlen(long int nb)
+{
+	size_t	k;
+
+	k = 1;
+	if (nb < 0)
 	{
-		len++;
-		i = i * -1;
-		while (i >= 10)
-		{
-			len++;
-			i = i / 10;
-		}
+		nb *= -1;
+		k++;
 	}
-	len++;
-	return (len);
+	while (nb > 9)
+	{
+		nb /= 10;
+		k++;
+	}
+	return (k);
 }
 
 char	*ft_itoa(int n)
 {
-	char		*tab;
-	int			len;
+	char		*dest;
+	size_t		len;
 	long int	nb;
+	size_t		k;
 
+	k = 0;
 	nb = n;
-	len = len_tab(nb);
-	tab = malloc(sizeof(char) * (len + 1));
-	if (!tab)
-		return (tab);
+	len = ft_intlen(nb);
+	dest = malloc((len + 1));
+	if (!dest)
+		return (NULL);
 	if (nb < 0)
 	{
-		tab[0] = '-';
-		nb = nb * -1;
+		nb *= -1;
+		dest[k++] = '-';
 	}
-	tab[len] = '\0';
-	if (nb == 0)
-		tab[0] = '0';
-	while (nb > 0)
+	while (k < len)
 	{
-		len--;
-		tab[len] = (nb % 10) + '0';
-		nb = nb / 10;
+		dest[k++] = (nb % 10) + '0';
+		nb /= 10;
 	}
-	return (tab);
+	dest[k] = '\0';
+	return (ft_strrev(dest));
 }

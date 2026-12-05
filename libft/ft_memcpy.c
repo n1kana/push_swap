@@ -3,23 +3,30 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memcpy.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/10 14:31:14 by thalbart          #+#    #+#             */
-/*   Updated: 2026/11/18 15:42:23 by thalbart         ###   ########lyon.fr   */
+/*   Created: 2026/11/10 11:48:42 by lemille           #+#    #+#             */
+/*   Updated: 2026/11/10 13:28:30 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
 void	*ft_memcpy(void *dest, const void *src, size_t n)
 {
-	size_t	i;
+	unsigned char	*src2;
+	unsigned char	*dest2;
+	size_t			k;
 
-	i = 0;
-	while (i < n)
+	k = 0;
+	src2 = (unsigned char *)src;
+	dest2 = (unsigned char *)dest;
+	while (k < n)
 	{
-		((unsigned char *)dest)[i] = ((const unsigned char *)src)[i];
-		i++;
+		*dest2 = *src2;
+		dest2++;
+		src2++;
+		k++;
 	}
 	return (dest);
 }

@@ -3,35 +3,34 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstmap.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/18 12:04:10 by thalbart          #+#    #+#             */
-/*   Updated: 2026/11/19 14:42:21 by thalbart         ###   ########lyon.fr   */
+/*   Created: 2026/11/17 19:47:30 by lemille           #+#    #+#             */
+/*   Updated: 2026/11/18 10:12:32 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
 t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 {
-	t_list	*lsts;
-	t_list	*lstnew;
-	void	*elem;
+	void	*content;
+	t_list	*node;
+	t_list	*head;
 
-	lsts = NULL;
-	if (!lst || !f)
-		return (NULL);
-	while (lst != NULL)
+	head = NULL;
+	while (lst)
 	{
-		elem = f(lst->content);
-		lstnew = ft_lstnew(elem);
-		if (!lstnew)
+		content = f(lst->content);
+		node = ft_lstnew(content);
+		if (!node)
 		{
-			del(elem);
-			ft_lstclear(&lsts, del);
+			ft_lstclear(&head, del);
+			del(content);
 			return (NULL);
 		}
-		ft_lstadd_back(&lsts, lstnew);
+		ft_lstadd_back(&head, node);
 		lst = lst->next;
 	}
-	return (lsts);
+	return (head);
 }

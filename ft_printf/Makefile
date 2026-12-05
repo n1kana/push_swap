@@ -1,39 +1,40 @@
-# **************************************************************************** #
-#                                                                              #
-#                                                         :::      ::::::::    #
-#    Makefile                                           :+:      :+:    :+:    #
-#                                                     +:+ +:+         +:+      #
-#    By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+         #
-#                                                 +#+#+#+#+#+   +#+            #
-#    Created: 2026/11/26 21:01:43 by thalbart          #+#    #+#              #
-#    Updated: 2026/11/26 23:47:00 by thalbart         ###   ########lyon.fr    #
-#                                                                              #
-# **************************************************************************** #
-
 NAME = libftprintf.a
-CC = cc 
-CFLAGS = -Wall -Wextra -Werror
-SRCS =  tool_2.c \
-		tool_1.c \
-		read_str.c \
-		ft_printf.c
 
+SRC = ft_printf.c ft_print_hex.c \
+			ft_print_number.c ft_print_str.c \
+			ft_print_pointer.c
+INCLUDES = includes
+
+PRE = ./srcs/
+LIBFT_DIR = ../libft
+LIBFT = $(LIBFT_DIR)/libft.a
+
+SRCS = ${addprefix ${PRE}, ${SRC}}
 OBJS = ${SRCS:.c=.o}
+
+CC = cc
+CFLAGS = -Wall -Wextra -Werror -I$(INCLUDES) -I$(LIBFT_DIR)
 
 all: $(NAME)
 
-$(NAME): $(OBJS)
-	ar rcs $(NAME) $(OBJS)
+$(NAME): $(LIBFT) $(OBJS)
+	@cp $(LIBFT) $(NAME)
+	@ar rcs $(NAME) $(OBJS) 
 
-%.o:%.c libftprintf.h
-	$(CC) $(CFLAGS) -c $< -o $@
+$(LIBFT):
+	@$(MAKE) -C $(LIBFT_DIR)
+
+%.o: %.c Makefile $(INCLUDES)/ft_printf.h
+	@$(CC) -c $(CFLAGS) $< -o $@
 
 clean:
-	rm -f $(OBJS)
-fclean :clean
-	rm -f $(NAME)
+	@rm -f $(OBJS)
+	@$(MAKE) -C $(LIBFT_DIR) clean
+
+fclean: clean
+	@rm -f $(NAME)
+	@$(MAKE) -C $(LIBFT_DIR) fclean
 
 re: fclean all
 
 .PHONY: all clean fclean re
-

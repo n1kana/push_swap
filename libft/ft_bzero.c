@@ -3,24 +3,26 @@
 /*                                                        :::      ::::::::   */
 /*   ft_bzero.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/10 13:44:06 by thalbart          #+#    #+#             */
-/*   Updated: 2026/11/18 15:42:01 by thalbart         ###   ########lyon.fr   */
+/*   Created: 2026/11/10 10:40:56 by lemille           #+#    #+#             */
+/*   Updated: 2026/11/17 15:33:50 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
 void	ft_bzero(void *s, size_t n)
 {
-	size_t			i;
 	unsigned char	*p;
+	size_t			k;
 
-	p = (unsigned char *) s;
-	i = 0;
-	while (i < n)
+	k = 0;
+	p = (unsigned char *)s;
+	while (k < n)
 	{
-		p[i] = '\0';
-		i++;
+		*p = '\0';
+		p++;
+		k++;
 	}
 }
