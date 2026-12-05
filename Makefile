@@ -1,6 +1,6 @@
 NAME = push_swap
 
-SRC = test.c
+SRC = parse_nb.c parse_flag.c
 INCLUDES = includes
 
 PRE = ./srcs/

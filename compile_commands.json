@@ -1,0 +1,20 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/cc",
+      "-c",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Iincludes",
+      "-I./lib/libft",
+      "-I./lib/ft_printf",
+      "-o",
+      "main.o",
+      "main.c"
+    ],
+    "directory": "/home/lewn/ecole42/cursus42/push_swap",
+    "file": "/home/lewn/ecole42/cursus42/push_swap/main.c",
+    "output": "/home/lewn/ecole42/cursus42/push_swap/main.o"
+  }
+]

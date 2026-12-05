@@ -6,48 +6,23 @@
 /*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 14:21:53 by thalbart          #+#    #+#             */
-/*   Updated: 2026/12/05 17:36:24 by lewn             ###   ########lyon.fr   */
+/*   Updated: 2026/12/05 19:16:20 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
-int	is_valid(char *str)
-{
-	int	i;
+#include "push_swap.h"
 
-	i = 0;
-	while (str[i])
-	{
-		if ((str[i] >= 0 || str[i] <= 9) || str[i] != 32 || (str[i] <= 9 && str[i] >= 13))
-			return (-1);
-		i++;
-	}
-	return (0);
-}
-int	have_space(char	*str)
-{
-	int	i;
-
-	i = 0;
-	while (str[i])
-	{
-		if ((str[i] <= 9 && str[i] >= 13) || str[i] == 32)
-			return (1);
-		i++;
-	}
-	return (0);
-}
 int	main(int ac, char **av)
 {
+	char	*nbarg;
+	char	*flagarg;
 	int	i;
 
 	i = 0;
-	if (ac < 2)
+	if (ac == 1)
 		return (-1);
-	while (i <= ac)
-	{
-		if (!is_valid(av[i]))
-			return (0);
-		if (have_space(av[i]))
-			return (0);
-	}
+	
+	// traitement des argument puis tu check les args
+
+	if (is_valid_nb(av[nbarg]) && is_valid_flag(av[nbflag]))
 }
