@@ -6,27 +6,25 @@
 /*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 14:21:53 by thalbart          #+#    #+#             */
-/*   Updated: 2026/12/05 21:28:28 by thalbart         ###   ########lyon.fr   */
+/*   Updated: 2026/12/07 19:19:17 by thalbart         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
-
+#include "struct.h"
+#include "libft.h"
 #include "push_swap.h"
 
-int	main(int ac, char **av)
+int	main(int ac,char **av)
 {
-	char	*nbarg;
-	char	*flagarg;
+	t_node 	lst;
+	t_node	*temp;
 	int		i;
 
-	i = 0;
-	if (ac == 1)
+	if (ac < 2)
 		return (-1);
-	
-	// traitement des argument puis tu check les args
-	if (av[1][0] == '-')
-	{
-		if (!check_flags(av[1]))
-			return (0);
-	}
-	if (is_valid_nb(av[nbarg]) && is_valid_flag(av[nbflag]))
+	i = valid_flags(av[1],av[2]);
+	if (i < 1)
+		return (0);
+	lst = str_to_lst(i, av, ac, &lst);
+	print_lst(lst);
+	return (0);
 }
