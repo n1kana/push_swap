@@ -6,7 +6,7 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 19:12:18 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/05 19:31:12 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/08 16:46:51 by thalbart         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,11 +17,14 @@
 typedef struct s_node
 {
 	int				nbr;
+	int				pos;
 	struct s_node	*next;
 }	t_node;
 
-// Parsing
-int	is_valid_nb(char *arg);
-int	is_valid_flag(char *arg);
-
+t_node	*str_to_lst(int	i, char **av, int ac, t_node *lst);
+int	have_space(char	*str);
+int	is_valid(char *str);
+int	valid_flags(char *flg_a, char *flg_b);
+void	ft_nodeadd_back(t_node **lst, t_node *new);
+t_node	*ft_nodenew(int content);
 #endif

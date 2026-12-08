@@ -6,7 +6,7 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 19:16:43 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/07 18:57:08 by thalbart         ###   ########lyon.fr   */
+/*   Updated: 2026/12/08 22:38:12 by thalbart         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 #include "libft.h"
@@ -23,15 +23,15 @@ static int	ft_strcmp(char *s1, char *s2)
 
 static int	check_flags(char *str)
 {
-	if (ft_strcmp(str,"--simple"))
+	if (!ft_strcmp(str,"--simple"))
 		return (1);
-	if (ft_strcmp(str,"--medium"))
+	if (!ft_strcmp(str,"--medium"))
 		return (1);
-	if (ft_strcmp(str,"--complex"))
+	if (!ft_strcmp(str,"--complex"))
 		return (1);
-	if (ft_strcmp(str,"--adaptive"))
+	if (!ft_strcmp(str,"--adaptive"))
 		return (1);
-	if (ft_strcmp(str,"--bench"))
+	if (!ft_strcmp(str,"--bench"))
 		return (2);
 	return (0);
 }

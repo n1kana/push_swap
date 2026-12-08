@@ -6,7 +6,7 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 19:05:45 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/07 18:50:13 by thalbart         ###   ########lyon.fr   */
+/*   Updated: 2026/12/08 22:38:56 by thalbart         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 #include <stdlib.h>
@@ -23,7 +23,7 @@ int	is_valid(char *str)
 	size_t	i;
 
 	i = 0;
-	while (ft_isdigit(str[i]) || str[i] == 32 || (str[i] >= 9 && str[i] <= 13))
+	while (ft_isdigit(str[i]) || str[i] == 32)
 		i++;
 	if (str[i] != '\0')
 		return (0);
