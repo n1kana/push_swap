@@ -6,7 +6,7 @@
 /*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 14:21:53 by thalbart          #+#    #+#             */
-/*   Updated: 2026/12/09 17:28:44 by thalbart         ###   ########lyon.fr   */
+/*   Updated: 2026/12/09 18:55:58 by thalbart         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 #include "libft.h"
@@ -38,6 +38,8 @@ int	main(int ac, char **av)
 	else
 		i = valid_flags(av[1], av[2]);
 	lst = str_to_lst(i, av, ac, lst);
+	if (!check_doubles(lst))
+		return (0);
 	print_lst(lst);
 	return (0);
 }

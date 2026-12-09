@@ -6,7 +6,7 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 19:12:18 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/08 16:46:51 by thalbart         ###   ########lyon.fr   */
+/*   Updated: 2026/12/09 18:55:35 by thalbart         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,4 +27,5 @@ int	is_valid(char *str);
 int	valid_flags(char *flg_a, char *flg_b);
 void	ft_nodeadd_back(t_node **lst, t_node *new);
 t_node	*ft_nodenew(int content);
+int	check_doubles(t_node *lst);
 #endif

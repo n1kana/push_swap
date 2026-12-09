@@ -6,7 +6,7 @@
 /*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 17:15:49 by thalbart          #+#    #+#             */
-/*   Updated: 2026/12/09 17:24:41 by thalbart         ###   ########lyon.fr   */
+/*   Updated: 2026/12/09 17:56:40 by thalbart         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 #include <stdlib.h>
@@ -40,7 +40,7 @@ t_node	*str_to_lst(int i, char **av, int ac, t_node *lst)
 		if (have_space(av[i]))
 		{
 			strs = ft_split(av[i], ' ');
-			if (strs[1] == NULL)
+			if (strs[1] == NULL && av[1] == NULL)
 				return (0);
 			lst = convert_strs(strs, lst);
 			if (lst == NULL)
