@@ -6,7 +6,7 @@
 /*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 14:17:49 by thalbart          #+#    #+#             */
-/*   Updated: 2026/12/08 22:43:03 by thalbart         ###   ########lyon.fr   */
+/*   Updated: 2026/12/09 17:22:43 by thalbart         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 #include "push_swap.h"
@@ -39,4 +39,3 @@ t_node	*ft_nodenew(int content)
 	ptr->next = NULL;
 	return (ptr);
 }
-

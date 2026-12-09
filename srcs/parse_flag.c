@@ -6,7 +6,7 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 19:16:43 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/08 22:38:12 by thalbart         ###   ########lyon.fr   */
+/*   Updated: 2026/12/09 17:25:59 by thalbart         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 #include "libft.h"
@@ -19,19 +19,19 @@ static int	ft_strcmp(char *s1, char *s2)
 	while (s1[i] && s2[i] && s1[i] == s2[i])
 		i++;
 	return (s1[i] - s2[i]);
-} 
+}
 
 static int	check_flags(char *str)
 {
-	if (!ft_strcmp(str,"--simple"))
+	if (!ft_strcmp(str, "--simple"))
 		return (1);
-	if (!ft_strcmp(str,"--medium"))
+	if (!ft_strcmp(str, "--medium"))
 		return (1);
-	if (!ft_strcmp(str,"--complex"))
+	if (!ft_strcmp(str, "--complex"))
 		return (1);
-	if (!ft_strcmp(str,"--adaptive"))
+	if (!ft_strcmp(str, "--adaptive"))
 		return (1);
-	if (!ft_strcmp(str,"--bench"))
+	if (!ft_strcmp(str, "--bench"))
 		return (2);
 	return (0);
 }
@@ -49,9 +49,15 @@ static int	valid_double_flag(char *arg_a, char *arg_b)
 
 int	valid_flags(char *flg_a, char *flg_b)
 {
-	if (flg_a[0] == '-')
+	if (flg_b == NULL)
 	{
-		if (flg_b[0] == '-')
+		if (check_flags(flg_a) == 0)
+			return (1);
+		return (2);
+	}
+	if (flg_a[0] == '-' && flg_a[1] == '-')
+	{
+		if (flg_b[0] == '-' && flg_b[1] == '-')
 		{
 			if (valid_double_flag(flg_a, flg_b) == 0)
 				return (0);
@@ -59,8 +65,9 @@ int	valid_flags(char *flg_a, char *flg_b)
 		else if (check_flags(flg_a) == 0)
 			return (0);
 	}
-	if (flg_b[0] == '-')
+	if (flg_b[0] == '-' && flg_b[1] == '-')
+		return (3);
+	if (flg_a[0] == '-' && flg_a[1] == '-')
 		return (2);
 	return (1);
 }
-

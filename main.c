@@ -6,7 +6,7 @@
 /*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 14:21:53 by thalbart          #+#    #+#             */
-/*   Updated: 2026/12/08 22:47:10 by thalbart         ###   ########lyon.fr   */
+/*   Updated: 2026/12/09 17:28:44 by thalbart         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 #include "libft.h"
@@ -15,29 +15,29 @@
 
 void	print_lst(t_node *lst)
 {
-	t_node *temp;
-	
+	t_node	*temp;
+
 	temp = lst;
 	while (temp)
 	{
-		printf("%i\n",temp->nbr);
+		printf("%i\n", temp->nbr);
 		temp = temp->next;
 	}
 }
 
-int	main(int ac,char **av)
+int	main(int ac, char **av)
 {
-	t_node 	*lst;
+	t_node	*lst;
 	int		i;
 
 	lst = NULL;
-	if (ac < 2)
+	if (ac < 3 && !have_space(av[1]))
 		return (-1);
-	i = valid_flags(av[1],av[2]);
-	if (i < 1)
-		return (0);
+	if (ac < 3)
+		i = valid_flags(av[1], NULL);
+	else
+		i = valid_flags(av[1], av[2]);
 	lst = str_to_lst(i, av, ac, lst);
 	print_lst(lst);
 	return (0);
 }
-
