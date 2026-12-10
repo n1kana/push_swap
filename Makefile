@@ -1,6 +1,6 @@
 NAME = push_swap
 
-SRC = parse_nb.c parse_flag.c
+SRC = parse_nb.c parse_flag.c str_to_lst.c node_manipulation.c check_doubles.c
 INCLUDES = includes
 
 PRE = ./srcs/
@@ -19,7 +19,7 @@ SRCS = $(MAIN) ${addprefix ${PRE}, ${SRC}}
 OBJS = ${SRCS:.c=.o}
 
 CC = cc
-CFLAGS = -Wall -Wextra -Werror -I$(INCLUDES) -I$(LIBFT_DIR) -I$(PRINTF_DIR)
+CFLAGS = -Wall -Wextra -Werror -I$(INCLUDES) -I$(LIBFT_DIR) -I$(PRINTF_DIR) -g3
 
 all: $(NAME)
 
