@@ -6,11 +6,12 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 19:05:45 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/09 17:27:33 by thalbart         ###   ########lyon.fr   */
+/*   Updated: 2026/12/10 17:00:55 by thalbart         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 #include <stdlib.h>
 #include "libft.h"
+#include <stdio.h>
 
 int	is_valid(char *str)
 {
@@ -38,4 +39,30 @@ int	have_space(char	*str)
 		i++;
 	}
 	return (0);
+}
+
+long int	ft_atoil(const char *nptr)
+
+{
+	long int		result;
+	long int		sign;
+	size_t			k;
+
+	k = 0;
+	sign = 1;
+	result = 0;
+	while (nptr[k] == ' ' || (nptr[k] >= 9 && nptr[k] <= 13))
+		k++;
+	if (nptr[k] == '+' || nptr[k] == '-')
+	{
+		if (nptr[k] == '-')
+			sign = -1;
+		k++;
+	}
+	while (ft_isdigit((nptr[k])))
+	{
+		result *= 10;
+		result += nptr[k++] - '0';
+	}
+	return (result * sign);
 }

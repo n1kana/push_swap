@@ -6,10 +6,26 @@
 /*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/09 18:36:14 by thalbart          #+#    #+#             */
-/*   Updated: 2026/12/09 18:59:28 by thalbart         ###   ########lyon.fr   */
+/*   Updated: 2026/12/10 17:04:42 by thalbart         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 #include "push_swap.h"
+#include <stdlib.h>
+
+int	free_lst(t_node **lst)
+{
+	t_node	*next;
+
+	if (!lst)
+		return (0);
+	while (*lst)
+	{
+		next = (*lst)->next;
+		free(*lst);
+		*lst = next;
+	}
+	return (0);
+}
 
 int	check_doubles(t_node *lst)
 {
@@ -24,7 +40,7 @@ int	check_doubles(t_node *lst)
 		while (tmp)
 		{
 			if (index->nbr == tmp->nbr)
-				return (0);
+				return (free_lst(&lst));
 			tmp = tmp->next;
 		}
 		index = index->next;
