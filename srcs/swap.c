@@ -6,13 +6,13 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 15:30:47 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/10 15:57:42 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/10 16:39:00 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-int	sa(t_node **a)
+size_t	sa(t_node **a)
 {
 	int		nbr_a;
 	int		nbr_b;
@@ -25,9 +25,30 @@ int	sa(t_node **a)
 	temp->nbr = nbr_a;
 	temp = *a;
 	temp->nbr = nbr_b;
-	return (ft_printf("sa\n"));
+	ft_printf("sa\n");
+	return (1);
 }
 
-void	sb(t_node *b);
+size_t	sb(t_node **b)
+{
+	int		nbr_a;
+	int		nbr_b;
+	t_node	*temp;
 
-void	ss(t_node *a, t_node *b);
+	temp = *b;
+	nbr_a = temp->nbr;
+	temp = temp->next;
+	nbr_b = temp->nbr;
+	temp->nbr = nbr_a;
+	temp = *b;
+	temp->nbr = nbr_b;
+	ft_printf("sb\n");
+	return (1);
+}
+
+size_t	ss(t_node *a, t_node *b)
+{
+	sa(&a);
+	sb(&b);
+	return (1);
+}
