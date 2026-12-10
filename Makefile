@@ -1,6 +1,8 @@
 NAME = push_swap
 
-SRC = parse_nb.c parse_flag.c str_to_lst.c node_manipulation.c check_doubles.c
+SRC = parse_nb.c parse_flag.c str_to_lst.c node_manipulation.c check_doubles.c \
+			swap.c
+
 INCLUDES = includes
 
 PRE = ./srcs/
@@ -12,12 +14,14 @@ LIBFT_DIR = $(LIB_DIR)/libft
 LIBFT = $(LIBFT_DIR)/libft.a
 PRINTF = $(PRINTF_DIR)/libftprintf.a
 
+INC_PRINTF = $(PRINTF_DIR)/includes
+
 MAIN = main.c
 SRCS = $(MAIN) ${addprefix ${PRE}, ${SRC}}
 OBJS = ${SRCS:.c=.o}
 
 CC = cc
-CFLAGS = -Wall -Wextra -Werror -I$(INCLUDES) -I$(LIBFT_DIR) -I$(PRINTF_DIR) -g3
+CFLAGS = -Wall -Wextra -Werror -I$(INCLUDES) -I$(LIBFT_DIR) -I$(PRINTF_DIR) -I$(INC_PRINTF) -g3
 
 all: $(NAME)
 
