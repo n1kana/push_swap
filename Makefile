@@ -19,7 +19,7 @@ SRCS = $(MAIN) ${addprefix ${PRE}, ${SRC}}
 OBJS = ${SRCS:.c=.o}
 
 CC = cc
-CFLAGS = -Wall -Wextra -Werror -I$(INCLUDES) -I$(LIBFT_DIR) -I$(PRINTF_DIR) -g3
+CFLAGS = -Wall -Wextra -Werror -I$(INCLUDES) -I$(LIBFT_DIR) -I$(PRINTF_DIR) -I$(INC_PRINTF) -g3
 
 all: $(NAME)
 

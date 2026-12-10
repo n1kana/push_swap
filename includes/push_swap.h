@@ -6,7 +6,7 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 19:12:18 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/10 17:01:36 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/10 18:44:53 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,12 +31,14 @@ size_t		sb(t_node **b);
 
 // check doubles
 int			check_doubles(t_node *lst);
+int			free_lst(t_node **lst);
 
 // node manipulation
 void		ft_nodeadd_back(t_node **lst, t_node *new);
-t_node		*ft_nodenew(int content);
+t_node		*ft_nodenew(long int content);
 
 // parse_nb
+long int	ft_atoil(const char *nptr);
 int			have_space(char	*str);
 int			is_valid(char *str);
 

@@ -6,7 +6,7 @@
 /*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 14:17:49 by thalbart          #+#    #+#             */
-/*   Updated: 2026/12/09 17:22:43 by thalbart         ###   ########.fr       */
+/*   Updated: 2026/12/10 18:41:11 by lemille          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 #include "push_swap.h"
@@ -27,10 +27,12 @@ void	ft_nodeadd_back(t_node **lst, t_node *new)
 	}
 }
 
-t_node	*ft_nodenew(int content)
+t_node	*ft_nodenew(long int content)
 {
 	t_node	*ptr;
 
+	if (content > 2146473647 || content < -2146473648)
+		return (NULL);
 	ptr = malloc(sizeof(t_node));
 	ptr->pos = 0;
 	if (!ptr)
