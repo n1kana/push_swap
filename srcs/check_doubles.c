@@ -1,41 +1,50 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   node_manipulation.c                                :+:      :+:    :+:   */
+/*   check_doubles.c                                    :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/08 14:17:49 by thalbart          #+#    #+#             */
-/*   Updated: 2026/12/09 17:22:43 by thalbart         ###   ########.fr       */
+/*   Created: 2026/12/09 18:36:14 by thalbart          #+#    #+#             */
+/*   Updated: 2026/12/10 17:04:42 by thalbart         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 #include "push_swap.h"
 #include <stdlib.h>
 
-void	ft_nodeadd_back(t_node **lst, t_node *new)
+int	free_lst(t_node **lst)
 {
-	t_node	*temp;
+	t_node	*next;
 
-	temp = *lst;
-	if (!*lst)
-		*lst = new;
-	else
+	if (!lst)
+		return (0);
+	while (*lst)
 	{
-		while (temp->next)
-			temp = temp->next;
-		temp->next = new;
+		next = (*lst)->next;
+		free(*lst);
+		*lst = next;
 	}
+	return (0);
 }
 
-t_node	*ft_nodenew(int content)
+int	check_doubles(t_node *lst)
 {
-	t_node	*ptr;
+	t_node	*tmp;
+	t_node	*index;
 
-	ptr = malloc(sizeof(t_node));
-	ptr->pos = 0;
-	if (!ptr)
-		return (NULL);
-	ptr->nbr = content;
-	ptr->next = NULL;
-	return (ptr);
+	tmp = lst;
+	index = lst;
+	tmp = tmp->next;
+	while (index->next)
+	{
+		while (tmp)
+		{
+			if (index->nbr == tmp->nbr)
+				return (free_lst(&lst));
+			tmp = tmp->next;
+		}
+		index = index->next;
+		tmp = index->next;
+	}
+	return (1);
 }

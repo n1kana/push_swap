@@ -6,46 +6,63 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 19:05:45 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/05 19:17:40 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/10 17:00:55 by thalbart         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+#include <stdlib.h>
+#include "libft.h"
+#include <stdio.h>
 
-// fonction helper avec static pour ce fichier
-// si une fonction n est pas utiliser alors tu l as mais en static sinon
-// tu la met dans le header de includes et tu l importe avec 
-// #include "push__swap.h"
-
-
-// FONCTION HELPER A CORRIGER
-static int	is_valid(char *str)
+int	is_valid(char *str)
 {
-	int	i;
+	size_t	i;
 
 	i = 0;
-	while (str[i])
-	{
-		if ((str[i] >= 0 || str[i] <= 9) || str[i] != 32 || (str[i] <= 9 && str[i] >= 13))
-			return (-1);
+	if (str[i] == '-' || str[i] == '+')
 		i++;
-	}
-	return (0);
+	while (ft_isdigit(str[i]) || str[i] == 32)
+		i++;
+	if (str[i] != '\0')
+		return (0);
+	return (1);
 }
 
-static int	have_space(char	*str)
+int	have_space(char	*str)
 {
 	int	i;
 
 	i = 0;
 	while (str[i])
 	{
-		if ((str[i] <= 9 && str[i] >= 13) || str[i] == 32)
+		if (str[i] == 32)
 			return (1);
 		i++;
 	}
 	return (0);
 }
 
+long int	ft_atoil(const char *nptr)
 
+{
+	long int		result;
+	long int		sign;
+	size_t			k;
 
-// Fonction Principal de check pour savoir si les argument sont bons
-int	is_valid_nb(char *arg);
+	k = 0;
+	sign = 1;
+	result = 0;
+	while (nptr[k] == ' ' || (nptr[k] >= 9 && nptr[k] <= 13))
+		k++;
+	if (nptr[k] == '+' || nptr[k] == '-')
+	{
+		if (nptr[k] == '-')
+			sign = -1;
+		k++;
+	}
+	while (ft_isdigit((nptr[k])))
+	{
+		result *= 10;
+		result += nptr[k++] - '0';
+	}
+	return (result * sign);
+}
