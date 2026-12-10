@@ -12,6 +12,8 @@ LIBFT_DIR = $(LIB_DIR)/libft
 LIBFT = $(LIBFT_DIR)/libft.a
 PRINTF = $(PRINTF_DIR)/libftprintf.a
 
+INC_PRINTF = $(PRINTF_DIR)/includes
+
 MAIN = main.c
 SRCS = $(MAIN) ${addprefix ${PRE}, ${SRC}}
 OBJS = ${SRCS:.c=.o}
