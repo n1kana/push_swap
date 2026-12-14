@@ -1,13 +1,13 @@
 NAME = push_swap
 
-SRC = parse_nb.c parse_flag.c valid_flags.c str_to_lst.c check_doubles.c
+SRC = parse_nb.c parse_flag.c str_to_lst.c check_doubles.c node_manipulation.c
 INCLUDES = includes
 
 LIBFT_DIR = ./libft
 LIBFT = $(LIBFT_DIR)/libft.a
 
 MAIN = main.c
-SRCS = $(MAIN) $(addprefix, $(SRC))
+SRCS = $(MAIN) $(SRC)
 OBJS = $(SRCS:.c=.o)
 
 CC = cc

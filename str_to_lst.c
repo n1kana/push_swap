@@ -6,12 +6,12 @@
 /*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 17:15:49 by thalbart          #+#    #+#             */
-/*   Updated: 2026/12/10 17:03:38 by thalbart         ###   ########lyon.fr   */
+/*   Updated: 2026/12/14 03:50:25 by lemille          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-#include <stdlib.h>
-#include "libft.h"
+
 #include "push_swap.h"
+#include <stdlib.h>
 
 static void	free_tab(char **strs)
 {

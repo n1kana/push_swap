@@ -6,9 +6,10 @@
 /*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/09 18:36:14 by thalbart          #+#    #+#             */
-/*   Updated: 2026/12/10 17:04:42 by thalbart         ###   ########lyon.fr   */
+/*   Updated: 2026/12/14 02:59:20 by lemille          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "push_swap.h"
 #include <stdlib.h>
 

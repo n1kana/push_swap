@@ -6,12 +6,11 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 19:05:45 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/10 17:00:55 by thalbart         ###   ########.fr       */
+/*   Updated: 2026/12/14 02:39:19 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
-#include <stdlib.h>
-#include "libft.h"
-#include <stdio.h>
+
+#include "push_swap.h"
 
 int	is_valid(char *str)
 {

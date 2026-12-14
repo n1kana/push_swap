@@ -6,10 +6,11 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 19:16:43 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/09 17:25:59 by thalbart         ###   ########lyon.fr   */
+/*   Updated: 2026/12/14 02:38:59 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
-#include "libft.h"
+
+#include "push_swap.h"
 
 static int	ft_strcmp(char *s1, char *s2)
 {
