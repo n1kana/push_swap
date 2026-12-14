@@ -6,10 +6,10 @@
 /*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 14:21:53 by thalbart          #+#    #+#             */
-/*   Updated: 2026/12/10 16:59:43 by thalbart         ###   ########lyon.fr   */
+/*   Updated: 2026/12/14 01:43:04 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
-#include "libft.h"
+
 #include "push_swap.h"
 #include <stdio.h>
 #include <stdlib.h>

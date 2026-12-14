@@ -6,15 +6,15 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 19:12:18 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/10 18:44:53 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/14 02:26:30 by lemille          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef PUSH_SWAP_H
 # define PUSH_SWAP_H
 
-# include "libft.h"
 # include "ft_printf.h"
+# include "libft.h"
 
 // lst
 typedef struct s_node

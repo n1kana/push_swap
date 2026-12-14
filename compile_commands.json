@@ -1,126 +1,28 @@
 [
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj",
+  "directory": "/home/lewn/cursus42/core42/push_swap",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
    "-Iincludes",
-   "-I./lib/libft",
-   "-I./lib/ft_printf",
-   "-I./lib/ft_printf/includes",
-   "-g3",
-   "main.c",
+   "-I./libft",
+   "-c",
    "-o",
-   "main.o"
+   "main.o",
+   "main.c"
   ],
   "file": "main.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
-   "-Iincludes",
-   "-I./lib/libft",
-   "-I./lib/ft_printf",
-   "-I./lib/ft_printf/includes",
-   "-g3",
-   "srcs/parse_nb.c",
-   "-o",
-   "srcs/parse_nb.o"
-  ],
-  "file": "srcs/parse_nb.c"
- },
- {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj",
-  "arguments": [
-   "cc",
    "-c",
-   "-Wall",
-   "-Wextra",
-   "-Werror",
-   "-Iincludes",
-   "-I./lib/libft",
-   "-I./lib/ft_printf",
-   "-I./lib/ft_printf/includes",
-   "-g3",
-   "srcs/parse_flag.c",
-   "-o",
-   "srcs/parse_flag.o"
-  ],
-  "file": "srcs/parse_flag.c"
- },
- {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj",
-  "arguments": [
-   "cc",
-   "-c",
-   "-Wall",
-   "-Wextra",
-   "-Werror",
-   "-Iincludes",
-   "-I./lib/libft",
-   "-I./lib/ft_printf",
-   "-I./lib/ft_printf/includes",
-   "-g3",
-   "srcs/str_to_lst.c",
-   "-o",
-   "srcs/str_to_lst.o"
-  ],
-  "file": "srcs/str_to_lst.c"
- },
- {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj",
-  "arguments": [
-   "cc",
-   "-c",
-   "-Wall",
-   "-Wextra",
-   "-Werror",
-   "-Iincludes",
-   "-I./lib/libft",
-   "-I./lib/ft_printf",
-   "-I./lib/ft_printf/includes",
-   "-g3",
-   "srcs/node_manipulation.c",
-   "-o",
-   "srcs/node_manipulation.o"
-  ],
-  "file": "srcs/node_manipulation.c"
- },
- {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj",
-  "arguments": [
-   "cc",
-   "-c",
-   "-Wall",
-   "-Wextra",
-   "-Werror",
-   "-Iincludes",
-   "-I./lib/libft",
-   "-I./lib/ft_printf",
-   "-I./lib/ft_printf/includes",
-   "-g3",
-   "srcs/check_doubles.c",
-   "-o",
-   "srcs/check_doubles.o"
-  ],
-  "file": "srcs/check_doubles.c"
- },
- {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
-  "arguments": [
-   "cc",
-   "-c",
-   "-Wall",
-   "-Wextra",
-   "-Werror",
    "ft_bzero.c",
    "-o",
    "ft_bzero.o"
@@ -128,13 +30,13 @@
   "file": "ft_bzero.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_isalpha.c",
    "-o",
    "ft_isalpha.o"
@@ -142,13 +44,13 @@
   "file": "ft_isalpha.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_isdigit.c",
    "-o",
    "ft_isdigit.o"
@@ -156,13 +58,13 @@
   "file": "ft_isdigit.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_memcpy.c",
    "-o",
    "ft_memcpy.o"
@@ -170,13 +72,13 @@
   "file": "ft_memcpy.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_memset.c",
    "-o",
    "ft_memset.o"
@@ -184,13 +86,13 @@
   "file": "ft_memset.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_isalnum.c",
    "-o",
    "ft_isalnum.o"
@@ -198,13 +100,13 @@
   "file": "ft_isalnum.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_isascii.c",
    "-o",
    "ft_isascii.o"
@@ -212,13 +114,13 @@
   "file": "ft_isascii.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_isprint.c",
    "-o",
    "ft_isprint.o"
@@ -226,13 +128,13 @@
   "file": "ft_isprint.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_memmove.c",
    "-o",
    "ft_memmove.o"
@@ -240,13 +142,13 @@
   "file": "ft_memmove.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_strlen.c",
    "-o",
    "ft_strlen.o"
@@ -254,13 +156,13 @@
   "file": "ft_strlen.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_strlcpy.c",
    "-o",
    "ft_strlcpy.o"
@@ -268,13 +170,13 @@
   "file": "ft_strlcpy.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_strlcat.c",
    "-o",
    "ft_strlcat.o"
@@ -282,13 +184,13 @@
   "file": "ft_strlcat.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_toupper.c",
    "-o",
    "ft_toupper.o"
@@ -296,13 +198,13 @@
   "file": "ft_toupper.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_tolower.c",
    "-o",
    "ft_tolower.o"
@@ -310,13 +212,13 @@
   "file": "ft_tolower.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_strchr.c",
    "-o",
    "ft_strchr.o"
@@ -324,13 +226,13 @@
   "file": "ft_strchr.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_strrchr.c",
    "-o",
    "ft_strrchr.o"
@@ -338,13 +240,13 @@
   "file": "ft_strrchr.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_strncmp.c",
    "-o",
    "ft_strncmp.o"
@@ -352,13 +254,13 @@
   "file": "ft_strncmp.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_memchr.c",
    "-o",
    "ft_memchr.o"
@@ -366,13 +268,13 @@
   "file": "ft_memchr.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_memcmp.c",
    "-o",
    "ft_memcmp.o"
@@ -380,13 +282,13 @@
   "file": "ft_memcmp.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_strnstr.c",
    "-o",
    "ft_strnstr.o"
@@ -394,13 +296,13 @@
   "file": "ft_strnstr.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_atoi.c",
    "-o",
    "ft_atoi.o"
@@ -408,13 +310,13 @@
   "file": "ft_atoi.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_calloc.c",
    "-o",
    "ft_calloc.o"
@@ -422,13 +324,13 @@
   "file": "ft_calloc.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_strdup.c",
    "-o",
    "ft_strdup.o"
@@ -436,13 +338,13 @@
   "file": "ft_strdup.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_substr.c",
    "-o",
    "ft_substr.o"
@@ -450,13 +352,13 @@
   "file": "ft_substr.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_strjoin.c",
    "-o",
    "ft_strjoin.o"
@@ -464,13 +366,13 @@
   "file": "ft_strjoin.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_strtrim.c",
    "-o",
    "ft_strtrim.o"
@@ -478,13 +380,13 @@
   "file": "ft_strtrim.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_split.c",
    "-o",
    "ft_split.o"
@@ -492,13 +394,13 @@
   "file": "ft_split.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_itoa.c",
    "-o",
    "ft_itoa.o"
@@ -506,13 +408,13 @@
   "file": "ft_itoa.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_strmapi.c",
    "-o",
    "ft_strmapi.o"
@@ -520,13 +422,13 @@
   "file": "ft_strmapi.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_striteri.c",
    "-o",
    "ft_striteri.o"
@@ -534,13 +436,13 @@
   "file": "ft_striteri.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_putchar_fd.c",
    "-o",
    "ft_putchar_fd.o"
@@ -548,13 +450,13 @@
   "file": "ft_putchar_fd.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_putstr_fd.c",
    "-o",
    "ft_putstr_fd.o"
@@ -562,13 +464,13 @@
   "file": "ft_putstr_fd.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_putendl_fd.c",
    "-o",
    "ft_putendl_fd.o"
@@ -576,13 +478,13 @@
   "file": "ft_putendl_fd.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_putnbr_fd.c",
    "-o",
    "ft_putnbr_fd.o"
@@ -590,13 +492,13 @@
   "file": "ft_putnbr_fd.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_lstnew.c",
    "-o",
    "ft_lstnew.o"
@@ -604,13 +506,13 @@
   "file": "ft_lstnew.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_lstadd_front.c",
    "-o",
    "ft_lstadd_front.o"
@@ -618,13 +520,13 @@
   "file": "ft_lstadd_front.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_lstsize.c",
    "-o",
    "ft_lstsize.o"
@@ -632,13 +534,13 @@
   "file": "ft_lstsize.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_lstlast.c",
    "-o",
    "ft_lstlast.o"
@@ -646,13 +548,13 @@
   "file": "ft_lstlast.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_lstadd_back.c",
    "-o",
    "ft_lstadd_back.o"
@@ -660,13 +562,13 @@
   "file": "ft_lstadd_back.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_lstdelone.c",
    "-o",
    "ft_lstdelone.o"
@@ -674,13 +576,13 @@
   "file": "ft_lstdelone.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_lstclear.c",
    "-o",
    "ft_lstclear.o"
@@ -688,13 +590,13 @@
   "file": "ft_lstclear.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_lstiter.c",
    "-o",
    "ft_lstiter.o"
@@ -702,13 +604,13 @@
   "file": "ft_lstiter.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/libft",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
+   "-c",
    "ft_lstmap.c",
    "-o",
    "ft_lstmap.o"
@@ -716,83 +618,73 @@
   "file": "ft_lstmap.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/ft_printf",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
-   "-Iincludes",
-   "-I../libft",
-   "srcs/ft_printf.c",
+   "-c",
+   "ft_printf.c",
    "-o",
-   "srcs/ft_printf.o"
+   "ft_printf.o"
   ],
-  "file": "srcs/ft_printf.c"
+  "file": "ft_printf.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/ft_printf",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
-   "-Iincludes",
-   "-I../libft",
-   "srcs/ft_print_hex.c",
+   "-c",
+   "ft_print_hex.c",
    "-o",
-   "srcs/ft_print_hex.o"
+   "ft_print_hex.o"
   ],
-  "file": "srcs/ft_print_hex.c"
+  "file": "ft_print_hex.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/ft_printf",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
-   "-Iincludes",
-   "-I../libft",
-   "srcs/ft_print_number.c",
+   "-c",
+   "ft_print_number.c",
    "-o",
-   "srcs/ft_print_number.o"
+   "ft_print_number.o"
   ],
-  "file": "srcs/ft_print_number.c"
+  "file": "ft_print_number.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/ft_printf",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
-   "-Iincludes",
-   "-I../libft",
-   "srcs/ft_print_str.c",
+   "-c",
+   "ft_print_str.c",
    "-o",
-   "srcs/ft_print_str.o"
+   "ft_print_str.o"
   ],
-  "file": "srcs/ft_print_str.c"
+  "file": "ft_print_str.c"
  },
  {
-  "directory": "/home/lemille/Desktop/42Cursus/kbskfj/lib/ft_printf",
+  "directory": "/home/lewn/cursus42/core42/push_swap/libft",
   "arguments": [
    "cc",
-   "-c",
    "-Wall",
    "-Wextra",
    "-Werror",
-   "-Iincludes",
-   "-I../libft",
-   "srcs/ft_print_pointer.c",
+   "-c",
+   "ft_print_pointer.c",
    "-o",
-   "srcs/ft_print_pointer.o"
+   "ft_print_pointer.o"
   ],
-  "file": "srcs/ft_print_pointer.c"
+  "file": "ft_print_pointer.c"
  }
 ]
