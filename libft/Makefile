@@ -23,7 +23,7 @@ all: $(NAME)
 $(NAME): $(OBJS)
 	@ar rcs $@ $^
 
-%.o: %.c libft.h ft_printf.h Makefile
+%.o: %.c libft.h Makefile
 	@$(CC) $(CFLAGS) -c $< -o $@
 
 clean:

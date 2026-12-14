@@ -6,12 +6,11 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 14:06:28 by lemille           #+#    #+#             */
-/*   Updated: 2026/11/25 14:29:32 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/14 06:41:14 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "ft_printf.h"
-#include <stdarg.h>
+#include "libft.h"
 
 static int	ft_put_phex(unsigned long n)
 {

@@ -6,12 +6,11 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 08:31:02 by lemille           #+#    #+#             */
-/*   Updated: 2026/11/25 16:31:25 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/14 06:41:10 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "ft_printf.h"
-#include <stdarg.h>
+#include "libft.h"
 
 static int	ft_print_hex(char symbol, va_list args)
 {

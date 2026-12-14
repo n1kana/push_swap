@@ -6,11 +6,11 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 07:57:36 by lemille           #+#    #+#             */
-/*   Updated: 2026/11/25 14:07:30 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/14 06:40:47 by lemille          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "ft_printf.h"
+#include "libft.h"
 
 static int	ft_put_hex(unsigned long n, int upper)
 {

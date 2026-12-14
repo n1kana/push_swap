@@ -6,7 +6,7 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/11 14:40:28 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/08 14:10:31 by thalbart         ###   ########lyon.fr   */
+/*   Updated: 2026/12/14 06:40:25 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,6 +14,7 @@
 # define LIBFT_H
 
 # include <stddef.h>
+# include <stdarg.h>
 
 typedef struct s_list
 {
@@ -21,9 +22,8 @@ typedef struct s_list
 	struct s_list		*next;
 }	t_list;
 
+// libft
 unsigned int	ft_lstsize(t_list *lst);
-t_list			*ft_lstmap(t_list *lst, void *(*f)(void *),
-					void (*del)(void *));
 t_list			*ft_lstmap(t_list *lst, void *(*f)(void *),
 					void (*del)(void *));
 t_list			*ft_lstnew(void *content);
@@ -67,5 +67,15 @@ int				ft_isalpha(int c);
 int				ft_isalnum(int c);
 int				ft_toupper(int c);
 int				ft_tolower(int c);
+
+// ft_printf
+int				ft_printf(const char *f, ...);
+int				ft_print_s(char *str);
+int				ft_print_c(char c);
+int				ft_print_uint(unsigned int nb);
+int				ft_print_int(int nb);
+int				ft_print_lowerhex(unsigned int n);
+int				ft_print_upperhex(unsigned int n);
+int				ft_print_p(va_list args);
 
 #endif
