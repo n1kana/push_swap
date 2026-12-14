@@ -6,7 +6,7 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 19:16:43 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/14 02:38:59 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/14 10:51:47 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,7 +33,7 @@ static int	check_flags(char *str)
 	if (!ft_strcmp(str, "--adaptive"))
 		return (1);
 	if (!ft_strcmp(str, "--bench"))
-		return (2);
+		return (-1);
 	return (0);
 }
 

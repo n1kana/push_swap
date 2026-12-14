@@ -6,7 +6,7 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 17:02:17 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/10 17:09:12 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/14 10:24:48 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,30 +14,24 @@
 
 int	pa(t_node **a, t_node **b)
 {
-	t_node	*node_a;
-	t_node	*node_b;
-	int		temp;
+	t_node	*temp;
 
-	node_a = *a;
-	node_b = *b;
-	temp = node_a->nbr;
-	node_a->nbr = node_b->nbr;
-	node_b->nbr = temp;
-	ft_printf("pa\n");
+	if (!*b)
+		return (0);
+	temp = (*b);
+	(*b) = (*b)->next;
+	ft_nodeadd_front(a, temp);
 	return (1);
 }
 
 int	pb(t_node **a, t_node **b)
 {
-	t_node	*node_a;
-	t_node	*node_b;
-	int		temp;
+	t_node	*temp;
 
-	node_a = *a;
-	node_b = *b;
-	temp = node_a->nbr;
-	node_a->nbr = node_b->nbr;
-	node_b->nbr = temp;
-	ft_printf("pa\n");
+	if (!*a)
+		return (0);
+	temp = (*a);
+	(*a) = (*a)->next;
+	ft_nodeadd_front(b, temp);
 	return (1);
 }

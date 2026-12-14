@@ -6,7 +6,7 @@
 /*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 14:17:49 by thalbart          #+#    #+#             */
-/*   Updated: 2026/12/14 03:01:37 by lemille          ###   ########.fr       */
+/*   Updated: 2026/12/14 07:31:48 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,6 +28,12 @@ void	ft_nodeadd_back(t_node **lst, t_node *new)
 	}
 }
 
+void	ft_nodeadd_front(t_node **lst, t_node *new)
+{
+	new->next = *lst;
+	*lst = new;
+}
+
 t_node	*ft_nodenew(long int content)
 {
 	t_node	*ptr;
@@ -41,4 +47,17 @@ t_node	*ft_nodenew(long int content)
 	ptr->nbr = content;
 	ptr->next = NULL;
 	return (ptr);
+}
+
+unsigned int	ft_nodesize(t_node *lst)
+{
+	unsigned int	len;
+
+	len = 0;
+	while (lst)
+	{
+		lst = lst->next;
+		len++;
+	}
+	return (len);
 }
