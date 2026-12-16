@@ -1,6 +1,6 @@
 NAME = push_swap
 
-SRC = parse_nb.c parse_flag.c str_to_lst.c check_doubles.c node_manipulation.c node_clear.c \
+SRC = parse_nb.c parse_flag.c str_to_lst.c check_doubles.c node_manipulation.c node_clear.c print_op.c \
 			push.c reverse.c rotate.c swap.c \
 			simple.c
 INCLUDES = includes
@@ -13,7 +13,7 @@ SRCS = $(MAIN) $(SRC)
 OBJS = $(SRCS:.c=.o)
 
 CC = cc
-CFLAGS = -Wall -Wextra -Werror -I$(INCLUDES) -I$(LIBFT_DIR)
+CFLAGS = -Wall -Wextra -Werror -I$(INCLUDES) -I$(LIBFT_DIR) -g3
 
 all: $(NAME)
 

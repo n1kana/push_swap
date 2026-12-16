@@ -6,7 +6,7 @@
 /*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 14:21:53 by thalbart          #+#    #+#             */
-/*   Updated: 2026/12/15 14:44:46 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/16 15:00:19 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,7 +24,6 @@ void	print_lst(t_node *lst)
 		printf("%i\n", temp->nbr);
 		temp = temp->next;
 	}
-	free_lst(&lst);
 }
 
 int	main(int ac, char **av)
@@ -45,8 +44,12 @@ int	main(int ac, char **av)
 	if (!check_doubles(a))
 		return (0);
 	// TEST
+	ft_printf("\n~~~~~ a BASE ~~~~~\n");
 	print_lst(a);
-	ft_simple(&a, &b);
+	ft_printf("\n~~~~~ SIMPLE ~~~~~\n");
+	i = ft_simple(&a, &b);
+	ft_printf("\n~~~~~ RESULT ~~~~~\na :\n");
 	print_lst(a);
+	ft_printf("\ncount : %i\n", i);
 	return (0);
 }

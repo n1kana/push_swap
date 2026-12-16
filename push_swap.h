@@ -6,7 +6,7 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 19:12:18 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/15 14:43:09 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/16 13:14:33 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,7 +31,12 @@ int				valid_flags(char *flg_a, char *flg_b);
 int				check_doubles(t_node *lst);
 
 // print
-int				print_op(int (op)(t_node **y), char *name_op, t_node **y);
+int				print_rsx(int (op)(t_node **x), char *name_op, t_node **node);
+int				print_px(int (op)(t_node **a, t_node **b),
+					char *name_op, t_node **x, t_node **y);
+
+// simple
+int				ft_simple(t_node **a, t_node **b);
 
 // push
 int				pa(t_node **a, t_node **b);
