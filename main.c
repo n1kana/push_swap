@@ -6,7 +6,7 @@
 /*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 14:21:53 by thalbart          #+#    #+#             */
-/*   Updated: 2026/12/16 19:06:03 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/16 20:00:52 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -58,17 +58,9 @@ int	main(int ac, char **av)
 	// ~~~~~~~~~~~~~~~~~~~~~ MEDIUM ~~~~~~~~~~~~~~~~~~~~~~~~~
 	ft_printf("\n~~~~~ MEDIUM ~~~~~\n");
 	i = ft_medium(&a, &b);
-	t_node *temp = a;
 	i = 0;
 	ft_printf("\n | b: ");
 	print_lst(b);
-	while ((i != (ac - 1)))
-	{
-		ft_printf("\nrank : %i\n", temp->rank);
-		temp = temp->next;
-		i++;
-	}
-
 	// ~~~~~~~~~~~~~~~~~~~~~ RESULT ~~~~~~~~~~~~~~~~~~~~~
 	ft_printf("\ncount : %i\n", i);
 	ft_printf("\n~~~~~ RESULT ~~~~~\na :\n");
