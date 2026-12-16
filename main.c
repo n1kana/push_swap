@@ -6,7 +6,7 @@
 /*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 14:21:53 by thalbart          #+#    #+#             */
-/*   Updated: 2026/12/14 01:43:04 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/15 14:44:46 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,19 +29,24 @@ void	print_lst(t_node *lst)
 
 int	main(int ac, char **av)
 {
-	t_node	*lst;
+	t_node	*a;
+	t_node	*b;
 	int		i;
 
-	lst = NULL;
+	a = NULL;
+	b = NULL;
 	if (ac < 3)
 		i = valid_flags(av[1], NULL);
 	else
 		i = valid_flags(av[1], av[2]);
-	lst = str_to_lst(i, av, ac, lst);
-	if (lst == NULL)
+	a = str_to_lst(i, av, ac, a);
+	if (a == NULL)
 		return (0);
-	if (!check_doubles(lst))
+	if (!check_doubles(a))
 		return (0);
-	print_lst(lst);
+	// TEST
+	print_lst(a);
+	ft_simple(&a, &b);
+	print_lst(a);
 	return (0);
 }

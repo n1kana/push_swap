@@ -6,7 +6,7 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 19:12:18 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/15 13:41:20 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/15 14:43:09 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,6 +22,9 @@ typedef struct s_node
 	int				pos;
 	struct s_node	*next;
 }	t_node;
+
+// Algo
+int				ft_simple(t_node **a, t_node **b);
 
 // parsing
 int				valid_flags(char *flg_a, char *flg_b);
