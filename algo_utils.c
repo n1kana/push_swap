@@ -6,14 +6,18 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 19:19:54 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/16 19:35:20 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/16 20:05:22 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
+// faux
 int	get_pos(t_node *lst, t_node *node)
 {
+	int	i;
+
+	i = 0;
 	while (lst && node != lst)
 		lst = lst->next;
 	return (lst->rank);
