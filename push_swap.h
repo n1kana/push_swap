@@ -6,7 +6,7 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 19:12:18 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/16 13:14:33 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/16 19:26:16 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@
 typedef struct s_node
 {
 	int				nbr;
-	int				pos;
+	int				rank;
 	struct s_node	*next;
 }	t_node;
 
@@ -35,8 +35,13 @@ int				print_rsx(int (op)(t_node **x), char *name_op, t_node **node);
 int				print_px(int (op)(t_node **a, t_node **b),
 					char *name_op, t_node **x, t_node **y);
 
-// simple
+// algo utils
+int				ft_putfirst_a(t_node **a, t_node **b, t_node *node);
+int				ft_putfirst_b(t_node **a, t_node **b, t_node *node);
+
+// algo
 int				ft_simple(t_node **a, t_node **b);
+int				ft_medium(t_node **a, t_node **b);
 
 // push
 int				pa(t_node **a, t_node **b);

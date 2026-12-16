@@ -6,7 +6,7 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 07:28:31 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/14 07:37:54 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/16 15:28:15 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@
 static void	ft_nodedelone(t_node *lst)
 {
 	lst->nbr = 0;
-	lst->pos = 0;
+	lst->rank = 0;
 	free(lst);
 }
 
