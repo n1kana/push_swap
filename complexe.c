@@ -6,8 +6,13 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 15:13:13 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/17 15:13:14 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/17 22:28:53 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "push_swap.h"
 
+int	ft_complexe(t_node **a, t_node **b)
+{
+	return (0);
+}

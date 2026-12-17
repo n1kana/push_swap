@@ -6,7 +6,7 @@
 /*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 14:21:53 by thalbart          #+#    #+#             */
-/*   Updated: 2026/12/17 22:13:51 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/17 22:28:20 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,6 +26,22 @@ void	print_lst(t_node *lst)
 		printf("%i->%i\n", temp->rank, temp->nbr);
 		temp = temp->next;
 	}
+}
+
+static int	ft_dispatch(t_node **a, t_node **b, double disorder)
+{
+	int	count;
+
+	count = 0;
+	if (disorder < 0.2)
+		count = ft_simple(a, b);
+	else if (0.2 <= disorder && disorder < 0.5)
+		count = ft_medium(a, b);
+	else if (disorder >= 0.5)
+		count = ft_complex(a, b);
+	else
+		return (0);
+	return (count);
 }
 
 int	main(int ac, char **av)
@@ -50,7 +66,7 @@ int	main(int ac, char **av)
 		return (0);
 	disorder = ft_disorder(&a);
 	printf("\n disorder : %f\n", disorder);
-
+	ft_dispatch(&a, &b, disorder);
 
 
 
