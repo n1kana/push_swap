@@ -6,7 +6,7 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 19:12:18 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/17 16:30:26 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/17 22:09:40 by lemille          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,10 +30,19 @@ typedef struct s_op
 	int	ra;
 	int	rb;
 	int	rr;
+	int	rra;
+	int	rrb;
+	int	rrr;
 }	t_op;
 
-// Algo
+// algo
 int				ft_simple(t_node **a, t_node **b);
+
+// disorder
+double			ft_disorder(t_node **a);
+
+// math
+int				ft_sqrt(int x);
 
 // parsing
 int				valid_flags(char *flg_a, char *flg_b);
