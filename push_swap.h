@@ -6,7 +6,7 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 19:12:18 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/17 14:51:25 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/17 16:30:26 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,6 +22,15 @@ typedef struct s_node
 	int				rank;
 	struct s_node	*next;
 }	t_node;
+
+typedef struct s_op
+{
+	int	pa;
+	int	pb;
+	int	ra;
+	int	rb;
+	int	rr;
+}	t_op;
 
 // Algo
 int				ft_simple(t_node **a, t_node **b);

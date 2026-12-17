@@ -6,7 +6,7 @@
 /*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 14:21:53 by thalbart          #+#    #+#             */
-/*   Updated: 2026/12/16 20:00:52 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/17 16:51:48 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -47,23 +47,24 @@ int	main(int ac, char **av)
 		return (0);
 	// ~~~~~~~~~~~~~~~~~~~~~ TEST ~~~~~~~~~~~~~~~~~~~~~~~~~
 
+	i = 0;
 	ft_printf("\n~~~~~ a BASE ~~~~~\n");
 	print_lst(a);
 
 	// ~~~~~~~~~~~~~~~~~~~~~ SIMPLE ~~~~~~~~~~~~~~~~~~~~~
+	/*
 	ft_printf("\n~~~~~ SIMPLE ~~~~~\n");
-	//i = ft_simple(&a, &b);
+	i = ft_simple(&a, &b);
 	ft_printf("\ncount : %i\n", i);
-
+	*/
 	// ~~~~~~~~~~~~~~~~~~~~~ MEDIUM ~~~~~~~~~~~~~~~~~~~~~~~~~
 	ft_printf("\n~~~~~ MEDIUM ~~~~~\n");
 	i = ft_medium(&a, &b);
-	i = 0;
 	ft_printf("\n | b: ");
-	print_lst(b);
+	// print_lst(b);
 	// ~~~~~~~~~~~~~~~~~~~~~ RESULT ~~~~~~~~~~~~~~~~~~~~~
 	ft_printf("\ncount : %i\n", i);
 	ft_printf("\n~~~~~ RESULT ~~~~~\na :\n");
-	print_lst(a);
+	//print_lst(a);
 	return (0);
 }
