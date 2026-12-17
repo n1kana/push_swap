@@ -6,7 +6,7 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/11 14:40:28 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/14 06:40:25 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/17 15:01:37 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,6 +15,14 @@
 
 # include <stddef.h>
 # include <stdarg.h>
+
+# ifndef BUFFER_SIZE
+#  define BUFFER_SIZE 42
+# endif
+
+# ifndef MAX_FD
+#  define MAX_FD 1024
+# endif
 
 typedef struct s_list
 {
@@ -77,5 +85,12 @@ int				ft_print_int(int nb);
 int				ft_print_lowerhex(unsigned int n);
 int				ft_print_upperhex(unsigned int n);
 int				ft_print_p(va_list args);
+
+// get_next_line
+char			*get_next_line(int fd);
+char			*ft_strldup(const char *src, size_t size);
+char			*ft_strchr(const char *s, int c);
+size_t			ft_get_newline(const char *s);
+void			*ft_free_all(void *a, void *b);
 
 #endif

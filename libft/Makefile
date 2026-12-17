@@ -11,7 +11,9 @@ SRC = ft_bzero.c ft_isalpha.c ft_isdigit.c ft_memcpy.c ft_memset.c \
         ft_lstadd_back.c ft_lstdelone.c ft_lstclear.c ft_lstiter.c \
         ft_lstmap.c \
         ft_printf.c ft_print_hex.c ft_print_number.c \
-        ft_print_str.c ft_print_pointer.c
+        ft_print_str.c ft_print_pointer.c \
+				get_next_line_bonus.c get_next_line_bonus.h get_next_line_utils_bonus.c
+
 
 OBJS = $(SRC:.c=.o)
 
