@@ -6,7 +6,7 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 13:41:55 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/16 19:26:25 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/17 14:53:52 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,7 +34,7 @@ int	ft_simple(t_node **a, t_node **b)
 
 	count = 0;
 	while (*a)
-		count += ft_putfirst_a(a, b, find_min((*a)));
+		count += ft_pushtop(a, b, find_min((*a)), 'a');
 	while (*b)
 		count += print_px(pa, "pa", a, b);
 	return (count);

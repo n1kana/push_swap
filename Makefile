@@ -1,8 +1,8 @@
 NAME = push_swap
 
-SRC = parse_nb.c parse_flag.c str_to_lst.c check_doubles.c node_manipulation.c node_clear.c print_op.c \
+SRC = parse_nb.c parse_flag.c str_to_lst.c check_doubles.c node_manipulation.c node_clear.c print_op.c move_utils.c \
 			push.c reverse.c rotate.c swap.c \
-			algo_utils.c simple.c medium.c
+			simple.c medium.c
 INCLUDES = includes
 
 LIBFT_DIR = ./libft

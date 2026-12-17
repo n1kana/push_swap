@@ -6,7 +6,7 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 15:01:33 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/16 19:26:58 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/17 14:54:32 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -79,7 +79,7 @@ static int	set_chunk(t_node **a, t_node **b)
 		cursor = find_in_inter((*a), start, (start + t));
 		while (cursor)
 		{
-			count += ft_putfirst_a(a, b, cursor);
+			count += ft_pushtop(a, b, cursor, 'a');
 			cursor = find_in_inter((*a), start, (start + t));
 		}
 		start += t;
@@ -94,6 +94,6 @@ int	ft_medium(t_node **a, t_node **b)
 	set_rank((*a));
 	count = set_chunk(a, b);
 	while (*b)
-		count += ft_putfirst_b(a, b, find_max_rank((*b)));
+		count += ft_pushtop(a, b, find_max_rank((*b)), 'b');
 	return (count);
 }
