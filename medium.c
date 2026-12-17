@@ -6,7 +6,7 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 15:01:33 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/17 14:54:32 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/17 15:06:40 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -71,9 +71,9 @@ static int	set_chunk(t_node **a, t_node **b)
 	count = 0;
 	start = 0;
 	k = ft_nodesize(*a);
-	if (k < 5)
-		return (0);
 	t = k / 3;
+	if (t <= 0)
+		t = 1;
 	while (start < k)
 	{
 		cursor = find_in_inter((*a), start, (start + t));
