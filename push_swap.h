@@ -6,7 +6,7 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 19:12:18 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/17 22:09:40 by lemille          ###   ########.fr       */
+/*   Updated: 2026/12/17 22:31:04 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,18 +35,11 @@ typedef struct s_op
 	int	rrr;
 }	t_op;
 
-// algo
-int				ft_simple(t_node **a, t_node **b);
-
 // disorder
 double			ft_disorder(t_node **a);
 
 // math
 int				ft_sqrt(int x);
-
-// parsing
-int				valid_flags(char *flg_a, char *flg_b);
-int				check_doubles(t_node *lst);
 
 // print
 int				print_rsx(int (op)(t_node **x), char *name_op, t_node **node);
@@ -57,22 +50,17 @@ int				print_px(int (op)(t_node **a, t_node **b),
 int				ft_pushtop(t_node **a, t_node **b, t_node *node, char stack);
 
 // algo
+int				ft_complexe(t_node **a, t_node **b);
 int				ft_simple(t_node **a, t_node **b);
 int				ft_medium(t_node **a, t_node **b);
 
-// push
+// op
 int				pa(t_node **a, t_node **b);
 int				pb(t_node **a, t_node **b);
-
-// reverse
 int				rrr(t_node **a, t_node **b);
 int				rrx(t_node **x);
-
-// rotate
 int				rr(t_node **a, t_node **b);
 int				rx(t_node **x);
-
-// swap
 int				ss(t_node **a, t_node **b);
 int				sx(t_node **x);
 
@@ -85,7 +73,9 @@ void			ft_nodeclear(t_node **lst);
 unsigned int	ft_nodesize(t_node *lst);
 int				free_lst(t_node **lst);
 
-// parse_nb
+// parsing
+int				valid_flags(char *flg_a, char *flg_b);
+int				check_doubles(t_node *lst);
 long int		ft_atoil(const char *nptr);
 int				have_space(char	*str);
 int				is_valid(char *str);
