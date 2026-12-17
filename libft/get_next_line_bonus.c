@@ -6,11 +6,11 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 19:44:30 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/07 11:40:42 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/17 15:03:12 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "get_next_line_bonus.h"
+#include "libft.h"
 #include <stdlib.h>
 #include <unistd.h>
 
