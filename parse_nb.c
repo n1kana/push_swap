@@ -6,7 +6,7 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 19:05:45 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/14 02:39:19 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/18 16:30:45 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,6 +19,8 @@ int	is_valid(char *str)
 	i = 0;
 	if (str[i] == '-' || str[i] == '+')
 		i++;
+	if (!str[i])
+		return (0);
 	while (ft_isdigit(str[i]) || str[i] == 32)
 		i++;
 	if (str[i] != '\0')
