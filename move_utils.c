@@ -12,9 +12,9 @@
 
 #include "push_swap.h"
 
-static unsigned int	get_pos(t_node *lst, t_node *node)
+static int	get_pos(t_node *lst, t_node *node)
 {
-	unsigned int	i;
+	int	i;
 
 	i = 0;
 	while (lst && node != lst)
@@ -25,45 +25,39 @@ static unsigned int	get_pos(t_node *lst, t_node *node)
 	return (i);
 }
 
-static int	reverse_to_top(t_node **x, t_node *node, char *op)
+static int	rotate_to_top(t_ctx *c, t_node *node, char stack)
+{
+	t_node	**x;
+	int		count;
+	int		fwd;
+
+	x = &c->a;
+	if (stack == 'b')
+		x = &c->b;
+	fwd = get_pos(*x, node) < (int)(ft_nodesize(*x) / 2);
+	count = 0;
+	while (node != *x)
+	{
+		if (fwd && stack == 'a')
+			count += print_rsx(rx, "ra", x, &c->ops);
+		else if (fwd)
+			count += print_rsx(rx, "rb", x, &c->ops);
+		else if (stack == 'a')
+			count += print_rsx(rrx, "rra", x, &c->ops);
+		else
+			count += print_rsx(rrx, "rrb", x, &c->ops);
+	}
+	return (count);
+}
+
+int	ft_pushtop(t_ctx *c, t_node *node, char stack)
 {
 	int	count;
 
-	count = 0;
-	while (node != (*x))
-		count += print_rsx(rrx, op, x);
-	return (count);
-}
-
-static int	rotate_to_top(t_node **x, t_node *node, char *r, char *rr)
-{
-	int				count;
-	unsigned int	p;
-
-	count = 0;
-	p = get_pos(*x, node);
-	if (p < (ft_nodesize(*x) / 2))
-		while (node != (*x))
-			count += print_rsx(rx, r, x);
-	else
-		count += reverse_to_top(x, node, rr);
-	return (count);
-}
-
-int	ft_pushtop(t_node **a, t_node **b, t_node *node, char stack)
-{
-	int				count;
-
-	count = 0;
+	count = rotate_to_top(c, node, stack);
 	if (stack == 'a')
-	{
-		count += rotate_to_top(a, node, "ra", "rra");
-		count += print_px(pb, "pb", a, b);
-	}
+		count += print_px(pb, "pb", c);
 	else
-	{
-		count += rotate_to_top(b, node, "rb", "rrb");
-		count += print_px(pa, "pa", a, b);
-	}
+		count += print_px(pa, "pa", c);
 	return (count);
 }

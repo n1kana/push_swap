@@ -28,14 +28,14 @@ static t_node	*find_min(t_node *a)
 	return (min);
 }
 
-int	ft_simple(t_node **a, t_node **b)
+int	ft_simple(t_ctx *c)
 {
-	int		count;
+	int	count;
 
 	count = 0;
-	while (*a)
-		count += ft_pushtop(a, b, find_min((*a)), 'a');
-	while (*b)
-		count += print_px(pa, "pa", a, b);
+	while (c->a)
+		count += ft_pushtop(c, find_min(c->a), 'a');
+	while (c->b)
+		count += print_px(pa, "pa", c);
 	return (count);
 }

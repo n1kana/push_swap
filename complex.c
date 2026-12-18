@@ -12,8 +12,7 @@
 
 #include "push_swap.h"
 
-static int	partition_bit(t_node **a, t_node **b, unsigned int len,
-		unsigned int bit)
+static int	partition_bit(t_ctx *c, unsigned int len, unsigned int bit)
 {
 	unsigned int	i;
 	int				ops;
@@ -22,31 +21,31 @@ static int	partition_bit(t_node **a, t_node **b, unsigned int len,
 	ops = 0;
 	while (i++ < len)
 	{
-		if (((*a)->rank >> bit) & 1)
-			ops += print_rsx(rx, "ra", a);
+		if (((c->a)->rank >> bit) & 1)
+			ops += print_rsx(rx, "ra", &c->a, &c->ops);
 		else
-			ops += print_px(pb, "pb", a, b);
+			ops += print_px(pb, "pb", c);
 	}
-	while (*b)
-		ops += print_px(pa, "pa", a, b);
+	while (c->b)
+		ops += print_px(pa, "pa", c);
 	return (ops);
 }
 
-int	ft_complex(t_node **a, t_node **b)
+int	ft_complex(t_ctx *c)
 {
 	unsigned int	len;
 	unsigned int	max_rank;
 	unsigned int	bit;
 	int				ops;
 
-	len = ft_nodesize(*a);
+	len = ft_nodesize(c->a);
 	if (len < 2)
 		return (0);
-	ft_set_ranks(*a);
+	ft_set_ranks(c->a);
 	max_rank = len - 1;
 	bit = 0;
 	ops = 0;
 	while ((max_rank >> bit) != 0)
-		ops += partition_bit(a, b, len, bit++);
+		ops += partition_bit(c, len, bit++);
 	return (ops);
 }

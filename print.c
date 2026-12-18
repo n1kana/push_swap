@@ -22,19 +22,20 @@ void	print_pct(int pct)
 	ft_putstr_fd("%\n", 2);
 }
 
-int	print_rsx(int (op)(t_node **x), char *name_op, t_node **node)
+int	print_rsx(int (op)(t_node **x), char *name_op, t_node **node, t_op *o)
 {
 	if (!op(node))
 		return (0);
 	ft_printf("%s\n", name_op);
+	set_op_counter(o, name_op);
 	return (1);
 }
 
-int	print_px(int (op)(t_node **a, t_node **b),
-			char *name_op, t_node **x, t_node **y)
+int	print_px(int (op)(t_node **a, t_node **b), char *name_op, t_ctx *c)
 {
-	if (!op(x, y))
+	if (!op(&c->a, &c->b))
 		return (0);
 	ft_printf("%s\n", name_op);
+	set_op_counter(&c->ops, name_op);
 	return (1);
 }

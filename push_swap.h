@@ -38,6 +38,13 @@ typedef struct s_op
 	int	rrr;
 }	t_op;
 
+typedef struct s_ctx
+{
+	t_node	*a;
+	t_node	*b;
+	t_op	ops;
+}	t_ctx;
+
 typedef struct s_config
 {
 	int	mode;
@@ -45,8 +52,11 @@ typedef struct s_config
 	int	index;
 }	t_config;
 
+// bench
+void			ft_print_bench(double disorder, int ops, int mode, t_op *o);
+void			set_op_counter(t_op *o, char *name);
+
 // disorder
-void			ft_print_bench(double disorder, int ops, int mode, t_op lst_op);
 int				ft_parse_options(int ac, char **av, t_config *cfg);
 void			ft_set_ranks(t_node *a);
 double			ft_disorder(t_node **a);
@@ -56,18 +66,19 @@ int				ft_round(double nbr);
 int				ft_sqrt(int x);
 
 // print
-int				print_rsx(int (op)(t_node **x), char *name_op, t_node **node);
+int				print_rsx(int (op)(t_node **x), char *name_op,
+					t_node **node, t_op *o);
 int				print_px(int (op)(t_node **a, t_node **b),
-					char *name_op, t_node **x, t_node **y);
+					char *name_op, t_ctx *c);
 void			print_pct(int pct);
 
 // algo utils
-int				ft_pushtop(t_node **a, t_node **b, t_node *node, char stack);
+int				ft_pushtop(t_ctx *c, t_node *node, char stack);
 
 // algo
-int				ft_complex(t_node **a, t_node **b);
-int				ft_simple(t_node **a, t_node **b);
-int				ft_medium(t_node **a, t_node **b);
+int				ft_complex(t_ctx *c);
+int				ft_simple(t_ctx *c);
+int				ft_medium(t_ctx *c);
 
 // op
 int				pa(t_node **a, t_node **b);

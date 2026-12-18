@@ -60,7 +60,7 @@ static void	set_rank(t_node *a)
 	}
 }
 
-static int	set_chunk(t_node **a, t_node **b)
+static int	set_chunk(t_ctx *c)
 {
 	t_node	*cursor;
 	int		count;
@@ -70,32 +70,32 @@ static int	set_chunk(t_node **a, t_node **b)
 
 	count = 0;
 	start = 0;
-	k = ft_nodesize(*a);
+	k = ft_nodesize(c->a);
 	t = ft_sqrt(k);
 	if (t <= 0)
 		t = 1;
 	while (start < k)
 	{
-		cursor = find_in_inter((*a), start, (start + t));
+		cursor = find_in_inter(c->a, start, (start + t));
 		while (cursor)
 		{
-			count += ft_pushtop(a, b, cursor, 'a');
-			if ((*b)->rank < start + t / 2)
-				count += print_rsx(rx, "rb", b);
-			cursor = find_in_inter((*a), start, (start + t));
+			count += ft_pushtop(c, cursor, 'a');
+			if (c->b->rank < start + t / 2)
+				count += print_rsx(rx, "rb", &c->b, &c->ops);
+			cursor = find_in_inter(c->a, start, (start + t));
 		}
 		start += t;
 	}
 	return (count);
 }
 
-int	ft_medium(t_node **a, t_node **b)
+int	ft_medium(t_ctx *c)
 {
-	int		count;
+	int	count;
 
-	set_rank((*a));
-	count = set_chunk(a, b);
-	while (*b)
-		count += ft_pushtop(a, b, find_max_rank((*b)), 'b');
+	set_rank(c->a);
+	count = set_chunk(c);
+	while (c->b)
+		count += ft_pushtop(c, find_max_rank(c->b), 'b');
 	return (count);
 }

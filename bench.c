@@ -12,19 +12,70 @@
 
 #include "push_swap.h"
 
-void	set_op_counter(t_op lst_ops)
+static void	count_rot(t_op *o, char *n)
 {
-	char	*line;
-
-
+	if (!ft_strncmp(n, "ra", 3))
+		o->ra++;
+	else if (!ft_strncmp(n, "rb", 3))
+		o->rb++;
+	else if (!ft_strncmp(n, "rr", 3))
+		o->rr++;
+	else if (!ft_strncmp(n, "rra", 4))
+		o->rra++;
+	else if (!ft_strncmp(n, "rrb", 4))
+		o->rrb++;
+	else if (!ft_strncmp(n, "rrr", 4))
+		o->rrr++;
 }
 
-void	ft_print_bench(double disorder, int ops, int mode)
+void	set_op_counter(t_op *o, char *n)
 {
-	t_op	lst_ops;
+	if (!ft_strncmp(n, "sa", 3))
+		o->sa++;
+	else if (!ft_strncmp(n, "sb", 3))
+		o->sb++;
+	else if (!ft_strncmp(n, "ss", 3))
+		o->ss++;
+	else if (!ft_strncmp(n, "pa", 3))
+		o->pa++;
+	else if (!ft_strncmp(n, "pb", 3))
+		o->pb++;
+	else
+		count_rot(o, n);
+}
+
+static void	put_op(char *name, int n, int last)
+{
+	ft_putstr_fd(name, 2);
+	ft_putstr_fd(": ", 2);
+	ft_putnbr_fd(n, 2);
+	if (last)
+		ft_putstr_fd("\n", 2);
+	else
+		ft_putstr_fd(" ", 2);
+}
+
+static void	print_counts(t_op *o)
+{
+	ft_putstr_fd("[bench] ", 2);
+	put_op("sa", o->sa, 0);
+	put_op("sb", o->sb, 0);
+	put_op("ss", o->ss, 0);
+	put_op("pa", o->pa, 0);
+	put_op("pb", o->pb, 1);
+	ft_putstr_fd("[bench] ", 2);
+	put_op("ra", o->ra, 0);
+	put_op("rb", o->rb, 0);
+	put_op("rr", o->rr, 0);
+	put_op("rra", o->rra, 0);
+	put_op("rrb", o->rrb, 0);
+	put_op("rrr", o->rrr, 1);
+}
+
+void	ft_print_bench(double disorder, int ops, int mode, t_op *o)
+{
 	char	*name;
 
-	set_op_counter(lst_ops);
 	name = "adaptive O(n log n)";
 	if (mode == 1)
 		name = "simple O(n^2)";
@@ -38,6 +89,6 @@ void	ft_print_bench(double disorder, int ops, int mode)
 	ft_putstr_fd(name, 2);
 	ft_putstr_fd("\n[bench] op: ", 2);
 	ft_putnbr_fd(ops, 2);
-	ft_putstr_fd("\n[bench] ", 2);
-	ft_printf("sa: %d sb: %d", lst_op->ra);
+	ft_putstr_fd("\n", 2);
+	print_counts(o);
 }
