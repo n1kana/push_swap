@@ -6,9 +6,14 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 17:27:19 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/17 19:25:04 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/18 18:00:14 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
+
+int	ft_round(double nbr)
+{
+	return ((int)(nbr * 10000 + 0.5));
+}
 
 int	ft_sqrt(int x)
 {

@@ -6,31 +6,25 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/18 16:56:27 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/18 16:56:53 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/18 18:39:27 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-static int	ft_round(double nbr)
+void	set_op_counter(t_op lst_ops)
 {
-	return ((int)(nbr * 10000 + 0.5));
-}
+	char	*line;
 
-static void	print_pct(int pct)
-{
-	ft_putnbr_fd(pct / 100, 2);
-	ft_putchar_fd('.', 2);
-	if (pct % 100 < 10)
-		ft_putchar_fd('0', 2);
-	ft_putnbr_fd(pct % 100, 2);
-	ft_putstr_fd("%\n", 2);
+
 }
 
 void	ft_print_bench(double disorder, int ops, int mode)
 {
+	t_op	lst_ops;
 	char	*name;
 
+	set_op_counter(lst_ops);
 	name = "adaptive O(n log n)";
 	if (mode == 1)
 		name = "simple O(n^2)";
@@ -42,7 +36,8 @@ void	ft_print_bench(double disorder, int ops, int mode)
 	print_pct(ft_round(disorder));
 	ft_putstr_fd("[bench] strategy: ", 2);
 	ft_putstr_fd(name, 2);
-	ft_putstr_fd("\n[bench] operations: ", 2);
+	ft_putstr_fd("\n[bench] op: ", 2);
 	ft_putnbr_fd(ops, 2);
-	ft_putchar_fd('\n', 2);
+	ft_putstr_fd("\n[bench] ", 2);
+	ft_printf("sa: %d sb: %d", lst_op->ra);
 }

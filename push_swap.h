@@ -6,7 +6,7 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 19:12:18 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/18 15:33:32 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/18 18:38:28 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,6 +25,9 @@ typedef struct s_node
 
 typedef struct s_op
 {
+	int	sa;
+	int	sb;
+	int	ss;
 	int	pa;
 	int	pb;
 	int	ra;
@@ -43,18 +46,20 @@ typedef struct s_config
 }	t_config;
 
 // disorder
+void			ft_print_bench(double disorder, int ops, int mode, t_op lst_op);
 int				ft_parse_options(int ac, char **av, t_config *cfg);
 void			ft_set_ranks(t_node *a);
-void			ft_print_bench(double disorder, int ops, int mode);
 double			ft_disorder(t_node **a);
 
 // math
+int				ft_round(double nbr);
 int				ft_sqrt(int x);
 
 // print
 int				print_rsx(int (op)(t_node **x), char *name_op, t_node **node);
 int				print_px(int (op)(t_node **a, t_node **b),
 					char *name_op, t_node **x, t_node **y);
+void			print_pct(int pct);
 
 // algo utils
 int				ft_pushtop(t_node **a, t_node **b, t_node *node, char stack);
