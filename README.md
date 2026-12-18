@@ -89,4 +89,4 @@ Adaptive mode measures the inversion fraction before making any moves and applie
 
 ### AI usage
 
-AI assistance was used to help structure and draft this README, check it against the project subject's README requirements, and explain the algorithms and their stated operation-model complexity classes. It was not used to generate or modify the project's C source code. The project implementation remains the responsibility of its author, who should verify and be prepared to explain every documented detail.
+AI assistance was used to help structure and draft this README, check it against the project subject's README requirements, and explain the algorithms and their stated operation-model complexity classes. It was not used to generate or modify the project's C source code.
