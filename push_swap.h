@@ -6,7 +6,7 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 19:12:18 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/18 11:43:50 by lemille          ###   ########.fr       */
+/*   Updated: 2026/12/18 13:55:41 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -72,6 +72,7 @@ t_node			*ft_nodenew(long int content);
 void			ft_nodeclear(t_node **lst);
 unsigned int	ft_nodesize(t_node *lst);
 int				free_lst(t_node **lst);
+void			set_rank(t_node *a);
 
 // parsing
 int				valid_flags(char *flg_a, char *flg_b);

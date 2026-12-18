@@ -6,7 +6,7 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 15:01:33 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/17 21:03:16 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/18 13:55:43 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,29 +35,6 @@ static t_node	*find_in_inter(t_node *a, int start, int end)
 	while (a && (a->rank < start || a->rank >= end))
 		a = a->next;
 	return (a);
-}
-
-static void	set_rank(t_node *a)
-{
-	t_node	*current;
-	t_node	*cursor;
-	int		i;
-
-	i = 0;
-	current = a;
-	while (current)
-	{
-		cursor = a;
-		while (cursor)
-		{
-			if (cursor->nbr < current->nbr)
-				i++;
-			cursor = cursor->next;
-		}
-		current->rank = i;
-		current = current->next;
-		i = 0;
-	}
 }
 
 static int	set_chunk(t_node **a, t_node **b)
