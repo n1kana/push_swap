@@ -6,7 +6,7 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 19:12:18 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/17 22:31:04 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/18 11:43:50 by lemille          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -50,7 +50,7 @@ int				print_px(int (op)(t_node **a, t_node **b),
 int				ft_pushtop(t_node **a, t_node **b, t_node *node, char stack);
 
 // algo
-int				ft_complexe(t_node **a, t_node **b);
+int				ft_complex(t_node **a, t_node **b);
 int				ft_simple(t_node **a, t_node **b);
 int				ft_medium(t_node **a, t_node **b);
 

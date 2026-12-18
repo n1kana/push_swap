@@ -6,7 +6,7 @@
 /*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 14:21:53 by thalbart          #+#    #+#             */
-/*   Updated: 2026/12/17 22:28:20 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/18 13:44:06 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -66,7 +66,7 @@ int	main(int ac, char **av)
 		return (0);
 	disorder = ft_disorder(&a);
 	printf("\n disorder : %f\n", disorder);
-	ft_dispatch(&a, &b, disorder);
+	//ft_dispatch(&a, &b, disorder);
 
 
 
@@ -90,7 +90,7 @@ int	main(int ac, char **av)
 	*/
 	// ~~~~~~~~~~~~~~~~~~~~~ COMPLEX ~~~~~~~~~~~~~~~~~~~~~
 	ft_printf("\n~~~~~ Complexe ~~~~~~\n");
-	//i = ft_complex(tamerelappure);
+	i = ft_complex(&a, &b);
 	// ~~~~~~~~~~~~~~~~~~~~~ RESULT ~~~~~~~~~~~~~~~~~~~~~
 	ft_printf("\n~~~~~ RESULT ~~~~~\na :\n");
 	ft_printf("\nNombre d operation : %i\n", i);
