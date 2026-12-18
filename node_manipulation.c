@@ -6,7 +6,7 @@
 /*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 14:17:49 by thalbart          #+#    #+#             */
-/*   Updated: 2026/12/18 13:55:27 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/16 15:27:58 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -60,27 +60,4 @@ unsigned int	ft_nodesize(t_node *lst)
 		len++;
 	}
 	return (len);
-}
-
-void	set_rank(t_node *a)
-{
-	t_node	*current;
-	t_node	*cursor;
-	int		i;
-
-	i = 0;
-	current = a;
-	while (current)
-	{
-		cursor = a;
-		while (cursor)
-		{
-			if (cursor->nbr < current->nbr)
-				i++;
-			cursor = cursor->next;
-		}
-		current->rank = i;
-		current = current->next;
-		i = 0;
-	}
 }

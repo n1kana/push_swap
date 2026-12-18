@@ -6,7 +6,7 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 19:12:18 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/18 13:55:41 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/18 15:33:32 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,7 +35,17 @@ typedef struct s_op
 	int	rrr;
 }	t_op;
 
+typedef struct s_config
+{
+	int	mode;
+	int	bench;
+	int	index;
+}	t_config;
+
 // disorder
+int				ft_parse_options(int ac, char **av, t_config *cfg);
+void			ft_set_ranks(t_node *a);
+void			ft_print_bench(double disorder, int ops, int mode);
 double			ft_disorder(t_node **a);
 
 // math
@@ -72,7 +82,6 @@ t_node			*ft_nodenew(long int content);
 void			ft_nodeclear(t_node **lst);
 unsigned int	ft_nodesize(t_node *lst);
 int				free_lst(t_node **lst);
-void			set_rank(t_node *a);
 
 // parsing
 int				valid_flags(char *flg_a, char *flg_b);
@@ -80,5 +89,6 @@ int				check_doubles(t_node *lst);
 long int		ft_atoil(const char *nptr);
 int				have_space(char	*str);
 int				is_valid(char *str);
+void			show_error(void);
 
 #endif

@@ -3,34 +3,50 @@
 /*                                                        :::      ::::::::   */
 /*   complex.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
+/*   By: n1kana <n1kana@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/17 15:13:13 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/18 14:06:37 by lemille          ###   ########lyon.fr   */
+/*   Created: 2026/12/18 14:33:00 by n1kana            #+#    #+#             */
+/*   Updated: 2026/12/18 14:33:00 by n1kana           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-static size_t	get_pivot(t_node **a)
+static int	partition_bit(t_node **a, t_node **b, unsigned int len,
+		unsigned int bit)
 {
-	size_t	len;
-	size_t	i;
+	unsigned int	i;
+	int				ops;
 
 	i = 0;
-	len = ft_nodesize((*a));
-	if (len < 1)
-		return (0);
-	while (i < (len - 1) / 2)
-		i++;
-	return (i);
+	ops = 0;
+	while (i++ < len)
+	{
+		if (((*a)->rank >> bit) & 1)
+			ops += print_rsx(rx, "ra", a);
+		else
+			ops += print_px(pb, "pb", a, b);
+	}
+	while (*b)
+		ops += print_px(pa, "pa", a, b);
+	return (ops);
 }
 
 int	ft_complex(t_node **a, t_node **b)
 {
-	size_t	pivot;
+	unsigned int	len;
+	unsigned int	max_rank;
+	unsigned int	bit;
+	int				ops;
 
-	pivot = get_pivot(a);
-	set_rank((*a));
-	return (0);
+	len = ft_nodesize(*a);
+	if (len < 2)
+		return (0);
+	ft_set_ranks(*a);
+	max_rank = len - 1;
+	bit = 0;
+	ops = 0;
+	while ((max_rank >> bit) != 0)
+		ops += partition_bit(a, b, len, bit++);
+	return (ops);
 }
