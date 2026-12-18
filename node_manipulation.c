@@ -6,7 +6,7 @@
 /*   By: thalbart <thalbart@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 14:17:49 by thalbart          #+#    #+#             */
-/*   Updated: 2026/12/16 15:27:58 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/18 16:18:39 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -38,7 +38,7 @@ t_node	*ft_nodenew(long int content)
 {
 	t_node	*ptr;
 
-	if (content > 2146473647 || content < -2146473648)
+	if (content > 2147483647 || content < -2147483648)
 		return (NULL);
 	ptr = malloc(sizeof(t_node));
 	ptr->rank = 0;

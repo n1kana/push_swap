@@ -6,7 +6,7 @@
 /*   By: n1kana <n1kana@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/18 14:33:00 by n1kana            #+#    #+#             */
-/*   Updated: 2026/12/18 15:33:03 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/18 16:20:02 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,6 +34,7 @@ static int	start_sort(int ac, char **av, t_config cfg)
 	double	disorder;
 	int		ops;
 
+	b = NULL;
 	a = str_to_lst(cfg.index, av, ac, NULL);
 	if (!a)
 		return (show_error(), 1);
