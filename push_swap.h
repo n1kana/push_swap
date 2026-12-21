@@ -6,7 +6,7 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 19:12:18 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/18 18:38:28 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/21 16:36:09 by lemille          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -105,6 +105,6 @@ int				check_doubles(t_node *lst);
 long int		ft_atoil(const char *nptr);
 int				have_space(char	*str);
 int				is_valid(char *str);
-void			show_error(void);
+int				show_error(void);
 
 #endif

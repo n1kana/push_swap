@@ -6,7 +6,7 @@
 /*   By: n1kana <n1kana@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/18 14:33:00 by n1kana            #+#    #+#             */
-/*   Updated: 2026/12/18 16:20:02 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/21 16:35:54 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,12 +36,15 @@ static int	start_sort(int ac, char **av, t_config cfg)
 	ft_bzero(&c, sizeof(t_ctx));
 	c.a = str_to_lst(cfg.index, av, ac, NULL);
 	if (!c.a)
-		return (show_error(), 1);
+		return (show_error());
 	if (!check_doubles(c.a))
-		return (show_error(), 1);
+		return (show_error());
 	disorder = ft_disorder(&c.a);
 	if (disorder == 0)
-		return (ft_nodeclear(&c.a), 0);
+	{
+		ft_nodeclear(&c.a);
+		return (0);
+	}
 	ops = run_algo(&c, cfg.mode, disorder);
 	if (cfg.bench)
 		ft_print_bench(disorder, ops, cfg.mode, &c.ops);
@@ -60,6 +63,9 @@ int	main(int ac, char **av)
 	cfg.bench = 0;
 	cfg.index = 1;
 	if (!ft_parse_options(ac, av, &cfg) || cfg.index == ac)
-		return (show_error(), 1);
+	{
+		show_error();
+		return (1);
+	}
 	return (start_sort(ac, av, cfg));
 }

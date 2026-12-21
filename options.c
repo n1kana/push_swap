@@ -6,7 +6,7 @@
 /*   By: n1kana <n1kana@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/18 14:33:00 by n1kana            #+#    #+#             */
-/*   Updated: 2026/12/18 15:31:56 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/21 16:36:22 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,9 +22,10 @@ static int	is_flag(char *s)
 	return (!ft_strncmp(s, "--bench", 8));
 }
 
-void	show_error(void)
+int	show_error(void)
 {
 	write(2, "Error\n", 6);
+	return (1);
 }
 
 int	ft_parse_options(int ac, char **av, t_config *cfg)
