@@ -85,7 +85,7 @@ Adaptive mode measures the inversion fraction before making any moves and applie
 
 The project was built by two students, working in two stages.
 
-### thalbart — input handling (December 5–10)
+### thalbart — input handling
 
 - Started the project and created the parsing branch.
 - Argument parsing and validation: `parse_nb.c`, `str_to_lst.c`.
@@ -93,7 +93,7 @@ The project was built by two students, working in two stages.
 - Norm fixes on his part of the code.
 - Memory handling: list cleanup (`node_clear.c`) and malloc protection.
 
-### lemille — project setup, operations and algorithms (December 5–21)
+### lemille — project setup, operations and algorithms
 
 - Repository setup: root layout, merged `libft/` (libft + ft_printf), Makefile.
 - The Push_swap operations: `swap.c`, `push.c`, `rotate.c`, `reverse.c`, `print.c`, `move_utils.c`.
