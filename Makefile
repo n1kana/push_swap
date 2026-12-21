@@ -15,26 +15,31 @@ SRCS = $(MAIN) $(SRC)
 OBJS = $(SRCS:.c=.o)
 
 CC = cc
-CFLAGS = -Wall -Wextra -Werror -I$(INCLUDES) -I$(LIBFT_DIR) -g3
+CFLAGS = -Wall -Wextra -Werror -I$(INCLUDES) -I$(LIBFT_DIR)
 
 all: $(NAME)
 
-$(NAME): $(OBJS) $(LIBFT)
+$(NAME): $(LIBFT) $(OBJS)
+	@echo "Compiling push_swap"
 	@$(CC) $(OBJS) $(LIBFT) -o $@
 
 $(LIBFT):
-	@$(MAKE) -C $(LIBFT_DIR)
+	@echo "Compiling LIBFT"
+	@$(MAKE) -C $(LIBFT_DIR) --no-print-directory
 
 %.o: %.c Makefile $(INCLUDES)/push_swap.h
+	@echo "Compiling $@" 
 	@$(CC) $(CFLAGS) -c $< -o $@
 
 clean:
 	@rm -f $(OBJS)
-	@$(MAKE) -C $(LIBFT_DIR) clean
+	@echo "Removing binary files"
+	@$(MAKE) -C $(LIBFT_DIR) clean --no-print-directory
 
 fclean: clean
 	@rm -f $(NAME)
-	@$(MAKE) -C $(LIBFT_DIR) fclean
+	@echo "Removing executable"
+	@$(MAKE) -C $(LIBFT_DIR) fclean --no-print-directory
 
 re: fclean all
 
