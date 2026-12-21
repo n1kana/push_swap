@@ -1,6 +1,6 @@
 NAME = push_swap
 
-SRC = parse_nb.c parse_flag.c str_to_lst.c check_doubles.c node_manipulation.c \
+SRC = parse_nb.c str_to_lst.c check_doubles.c node_manipulation.c \
 			node_clear.c print.c move_utils.c math.c \
 			push.c reverse.c rotate.c swap.c \
 			simple.c medium.c complex.c rank.c disorder.c bench.c 
