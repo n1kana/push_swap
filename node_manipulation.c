@@ -41,9 +41,9 @@ t_node	*ft_nodenew(long int content)
 	if (content > 2147483647 || content < -2147483648)
 		return (NULL);
 	ptr = malloc(sizeof(t_node));
-	ptr->rank = 0;
 	if (!ptr)
 		return (NULL);
+	ptr->rank = 0;
 	ptr->nbr = content;
 	ptr->next = NULL;
 	return (ptr);

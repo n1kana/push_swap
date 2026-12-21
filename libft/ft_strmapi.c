@@ -28,6 +28,8 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 		return (dest);
 	}
 	dest = malloc(len + 1);
+	if (!dest)
+		return (NULL);
 	while (k < len)
 	{
 		dest[k] = f(k, s[k]);
