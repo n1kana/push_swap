@@ -6,7 +6,7 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 19:12:18 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/21 16:36:09 by lemille          ###   ########.fr       */
+/*   Updated: 2026/12/21 22:18:31 by lemille          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -58,7 +58,7 @@ void			set_op_counter(t_op *o, char *name);
 
 // disorder
 int				ft_parse_options(int ac, char **av, t_config *cfg);
-void			ft_set_ranks(t_node *a);
+void			set_rank(t_node *a);
 double			ft_disorder(t_node **a);
 
 // math

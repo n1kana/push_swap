@@ -6,7 +6,7 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/21 17:28:02 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/21 17:28:04 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/21 22:18:48 by lemille          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -41,7 +41,7 @@ int	ft_complex(t_ctx *c)
 	len = ft_nodesize(c->a);
 	if (len < 2)
 		return (0);
-	ft_set_ranks(c->a);
+	set_rank(c->a);
 	max_rank = len - 1;
 	bit = 0;
 	ops = 0;

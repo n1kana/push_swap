@@ -6,30 +6,31 @@
 /*   By: lemille <lemille@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/21 17:28:48 by lemille           #+#    #+#             */
-/*   Updated: 2026/12/21 17:28:49 by lemille          ###   ########lyon.fr   */
+/*   Updated: 2026/12/21 22:18:08 by lemille          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-void	ft_set_ranks(t_node *a)
+void	set_rank(t_node *a)
 {
-	t_node	*node;
-	t_node	*scan;
-	int		rank;
+	t_node	*current;
+	t_node	*cursor;
+	int		i;
 
-	node = a;
-	while (node)
+	i = 0;
+	current = a;
+	while (current)
 	{
-		rank = 0;
-		scan = a;
-		while (scan)
+		cursor = a;
+		while (cursor)
 		{
-			if (scan->nbr < node->nbr)
-				rank++;
-			scan = scan->next;
+			if (cursor->nbr < current->nbr)
+				i++;
+			cursor = cursor->next;
 		}
-		node->rank = rank;
-		node = node->next;
+		current->rank = i;
+		current = current->next;
+		i = 0;
 	}
 }
