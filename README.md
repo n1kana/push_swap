@@ -81,6 +81,33 @@ The complex strategy normalizes values to ranks from 0 through n−1, then proce
 
 Adaptive mode measures the inversion fraction before making any moves and applies the thresholds above. The thresholds select the quadratic baseline for nearly ordered input, the chunk strategy for intermediate disorder, and the O(n log n) rank-based strategy for highly disordered input. This gives an explicit rule that balances strategy choice against the input's initial order while retaining the corresponding operation-model class in each regime. The disorder calculation takes O(n²) time and O(1) additional space; it occurs before sorting and does not emit Push_swap operations.
 
+## Contributions
+
+The project was built by two students, working in two stages.
+
+### thalbart — input handling (December 5–10)
+
+- Started the project and created the parsing branch.
+- Argument parsing and validation: `parse_nb.c`, `str_to_lst.c`.
+- Duplicate detection: `check_doubles.c` ("no more double").
+- Norm fixes on his part of the code.
+- Memory handling: list cleanup (`node_clear.c`) and malloc protection.
+
+### lemille — project setup, operations and algorithms (December 5–21)
+
+- Repository setup: root layout, merged `libft/` (libft + ft_printf), Makefile.
+- The Push_swap operations: `swap.c`, `push.c`, `rotate.c`, `reverse.c`, `print.c`, `move_utils.c`.
+- The three sorting strategies: `simple.c`, `medium.c`, `complex.c`.
+- Rank normalization (`rank.c`), disorder metric and adaptive selection (`disorder.c`, `math.c`).
+- Flag handling (`options.c`) and the benchmark mode (`bench.c`).
+
+### Shared
+
+- Design choices (linked-list stacks, `t_node` structure, strategy thresholds).
+- Peer review of each other's code before the evaluation.
+- Integration of the parsing work into `main`.
+- This README.
+
 ## Resources
 
 - 42 project subject: *Push_swap* (the algorithm requirements, operation model, and README requirements for this project).

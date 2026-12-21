@@ -45,14 +45,17 @@ static t_node	*convert_strs(char **strs, t_node *lst)
 {
 	size_t	i;
 	t_node	*temp;
+	int		error;
 
 	i = 0;
+	if (!strs)
+		return (NULL);
 	while (strs[i])
 	{
 		if (!is_valid(strs[i]))
 			return (NULL);
-		temp = ft_nodenew(ft_atoil(strs[i]));
-		if (temp == NULL)
+		temp = ft_nodenew(ft_atoil(strs[i], &error));
+		if (temp == NULL || error)
 			return (free_error(&lst));
 		ft_nodeadd_back(&lst, temp);
 		i++;
@@ -64,8 +67,9 @@ t_node	*str_to_lst(int i, char **av, int ac, t_node *lst)
 {
 	t_node	*temp;
 	char	**strs;
+	int		error;
 
-	while (i < ac)
+	while (++i < ac)
 	{
 		if (have_space(av[i]))
 		{
@@ -79,12 +83,11 @@ t_node	*str_to_lst(int i, char **av, int ac, t_node *lst)
 		{
 			if (!is_valid(av[i]))
 				return (free_error(&lst));
-			temp = ft_nodenew(ft_atoil(av[i]));
-			if (temp == NULL)
+			temp = ft_nodenew(ft_atoil(av[i], &error));
+			if (temp == NULL || error)
 				return (free_error(&lst));
 			ft_nodeadd_back(&lst, temp);
 		}
-		i++;
 	}
 	return (lst);
 }

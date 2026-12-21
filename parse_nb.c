@@ -42,13 +42,13 @@ int	have_space(char	*str)
 	return (0);
 }
 
-long int	ft_atoil(const char *nptr)
-
+long int	ft_atoil(const char *nptr, int *error)
 {
 	long int		result;
 	long int		sign;
 	size_t			k;
 
+	*error = 0;
 	k = 0;
 	sign = 1;
 	result = 0;
@@ -62,6 +62,8 @@ long int	ft_atoil(const char *nptr)
 	}
 	while (ft_isdigit((nptr[k])))
 	{
+		if (result > 2147483647)
+			*error = 1;
 		result *= 10;
 		result += nptr[k++] - '0';
 	}

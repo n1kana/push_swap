@@ -34,7 +34,7 @@ static int	start_sort(int ac, char **av, t_config cfg)
 	int		ops;
 
 	ft_bzero(&c, sizeof(t_ctx));
-	c.a = str_to_lst(cfg.index, av, ac, NULL);
+	c.a = str_to_lst(cfg.index - 1, av, ac, NULL);
 	if (!c.a)
 		return (show_error());
 	if (!check_doubles(c.a))

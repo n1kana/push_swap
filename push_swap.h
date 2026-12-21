@@ -102,7 +102,7 @@ int				free_lst(t_node **lst);
 // parsing
 int				valid_flags(char *flg_a, char *flg_b);
 int				check_doubles(t_node *lst);
-long int		ft_atoil(const char *nptr);
+long int		ft_atoil(const char *nptr, int *error);
 int				have_space(char	*str);
 int				is_valid(char *str);
 int				show_error(void);
